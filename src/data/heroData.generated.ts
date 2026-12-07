@@ -1,6 +1,6 @@
 // Auto-generado por scripts/sync-dota-data.mjs desde la API pública de OpenDota.
 // NO editar a mano. Re-sincroniza con: node scripts/sync-dota-data.mjs
-// Última sync: 2026-11-30
+// Última sync: 2026-12-07
 // Fuente: https://api.opendota.com (heroStats, matchups, itemPopularity).
 
 export type Bracket =
@@ -43,29 +43,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Carry",
       "Durable"
     ],
-    "overallWin": 0.548,
+    "overallWin": 0.553,
     "winByBracket": {
-      "herald": 0.547,
-      "guardian": 0.549,
-      "crusader": 0.551,
-      "archon": 0.556,
-      "legend": 0.548,
-      "ancient": 0.547,
-      "divine": 0.535
+      "herald": 0.535,
+      "guardian": 0.555,
+      "crusader": 0.56,
+      "archon": 0.558,
+      "legend": 0.553,
+      "ancient": 0.55,
+      "divine": 0.545
     },
     "pickByBracket": {
-      "herald": 5200,
-      "guardian": 21279,
-      "crusader": 53830,
-      "archon": 118507,
-      "legend": 163941,
-      "ancient": 108229,
-      "divine": 81803
+      "herald": 4430,
+      "guardian": 17029,
+      "crusader": 42644,
+      "archon": 91837,
+      "legend": 117661,
+      "ancient": 78649,
+      "divine": 58742
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "dark-willow",
+      "void-spirit",
+      "dragon-knight",
+      "disruptor",
+      "axe",
+      "windranger"
+    ],
+    "weakAgainst": [
+      "gyrocopter",
+      "snapfire",
+      "ember-spirit",
+      "tiny",
+      "ogre-magi",
+      "tidehunter"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Circlet",
+      "Magic Stick",
+      "Faerie Fire",
+      "Quelling Blade"
+    ],
+    "coreItems": [
+      "Blade of Alacrity",
+      "Staff of Wizardry",
+      "Ogre Axe",
+      "Point Booster",
+      "Sacred Relic"
+    ]
   },
   {
     "id": "alchemist",
@@ -82,56 +109,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Nuker"
     ],
-    "overallWin": 0.474,
+    "overallWin": 0.476,
     "winByBracket": {
-      "herald": 0.514,
+      "herald": 0.509,
       "guardian": 0.486,
-      "crusader": 0.483,
-      "archon": 0.473,
-      "legend": 0.468,
-      "ancient": 0.464,
-      "divine": 0.474
+      "crusader": 0.481,
+      "archon": 0.471,
+      "legend": 0.478,
+      "ancient": 0.473,
+      "divine": 0.469
     },
     "pickByBracket": {
-      "herald": 2107,
-      "guardian": 7101,
-      "crusader": 14971,
-      "archon": 24912,
-      "legend": 25893,
-      "ancient": 14345,
-      "divine": 8217
+      "herald": 2066,
+      "guardian": 7207,
+      "crusader": 15686,
+      "archon": 26109,
+      "legend": 26208,
+      "ancient": 14841,
+      "divine": 9112
     },
-    "counters": [
-      "ring-master",
-      "lifestealer",
-      "bristleback",
-      "jakiro",
-      "lion",
-      "tidehunter"
-    ],
-    "weakAgainst": [
-      "storm-spirit",
-      "doom",
-      "luna",
-      "monkey-king",
-      "slardar",
-      "tiny"
-    ],
-    "startItems": [
-      "Gauntlets of Strength",
-      "Iron Branch",
-      "Tango",
-      "Quelling Blade",
-      "Magic Stick",
-      "Faerie Fire"
-    ],
-    "coreItems": [
-      "Ogre Axe",
-      "Radiance",
-      "Talisman of Evasion",
-      "Sacred Relic",
-      "Blink Dagger"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "ancient-apparition",
@@ -145,56 +145,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.528,
+    "overallWin": 0.529,
     "winByBracket": {
-      "herald": 0.536,
+      "herald": 0.529,
       "guardian": 0.536,
-      "crusader": 0.536,
-      "archon": 0.534,
-      "legend": 0.534,
+      "crusader": 0.535,
+      "archon": 0.537,
+      "legend": 0.53,
       "ancient": 0.52,
-      "divine": 0.505
+      "divine": 0.512
     },
     "pickByBracket": {
-      "herald": 5251,
-      "guardian": 20484,
-      "crusader": 45866,
-      "archon": 90902,
-      "legend": 115335,
-      "ancient": 71047,
-      "divine": 50843
+      "herald": 4678,
+      "guardian": 18933,
+      "crusader": 43178,
+      "archon": 85123,
+      "legend": 99688,
+      "ancient": 60273,
+      "divine": 42430
     },
-    "counters": [
-      "disruptor",
-      "hoodwink",
-      "mars",
-      "shadow-fiend",
-      "axe",
-      "templar-assassin"
-    ],
-    "weakAgainst": [
-      "tusk",
-      "centaur-warrunner",
-      "largo",
-      "rubick",
-      "razor",
-      "skywrath-mage"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Tango",
-      "Blood Grenade",
-      "Observer and Sentry Wards",
-      "Faerie Fire",
-      "Smoke of Deceit"
-    ],
-    "coreItems": [
-      "Arcane Boots",
-      "Staff of Wizardry",
-      "Aghanim's Shard",
-      "Glimmer Cape",
-      "Vitality Booster"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "anti-mage",
@@ -208,35 +181,34 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.48,
+    "overallWin": 0.479,
     "winByBracket": {
-      "herald": 0.497,
+      "herald": 0.488,
       "guardian": 0.487,
-      "crusader": 0.484,
-      "archon": 0.481,
+      "crusader": 0.486,
+      "archon": 0.48,
       "legend": 0.478,
-      "ancient": 0.476,
-      "divine": 0.474
+      "ancient": 0.475,
+      "divine": 0.47
     },
     "pickByBracket": {
-      "herald": 8328,
-      "guardian": 30624,
-      "crusader": 64743,
-      "archon": 113732,
-      "legend": 120809,
-      "ancient": 65162,
-      "divine": 42524
+      "herald": 7381,
+      "guardian": 26531,
+      "crusader": 58113,
+      "archon": 100482,
+      "legend": 102123,
+      "ancient": 55094,
+      "divine": 36396
     },
     "counters": [
       "dark-willow",
-      "disruptor",
-      "rubick"
+      "rubick",
+      "disruptor"
     ],
     "weakAgainst": [
-      "lion",
       "skywrath-mage",
-      "storm-spirit",
       "windranger",
+      "storm-spirit",
       "ogre-magi"
     ],
     "startItems": [
@@ -267,24 +239,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.518,
+    "overallWin": 0.515,
     "winByBracket": {
-      "herald": 0.482,
-      "guardian": 0.504,
-      "crusader": 0.512,
-      "archon": 0.521,
-      "legend": 0.523,
-      "ancient": 0.524,
+      "herald": 0.491,
+      "guardian": 0.502,
+      "crusader": 0.51,
+      "archon": 0.516,
+      "legend": 0.517,
+      "ancient": 0.523,
       "divine": 0.515
     },
     "pickByBracket": {
-      "herald": 3368,
-      "guardian": 12193,
-      "crusader": 26338,
-      "archon": 42086,
-      "legend": 41143,
-      "ancient": 22239,
-      "divine": 15089
+      "herald": 3254,
+      "guardian": 11646,
+      "crusader": 25683,
+      "archon": 40934,
+      "legend": 38276,
+      "ancient": 21077,
+      "divine": 14428
     },
     "counters": [],
     "weakAgainst": [],
@@ -306,38 +278,38 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.496,
     "winByBracket": {
-      "herald": 0.512,
+      "herald": 0.516,
       "guardian": 0.512,
       "crusader": 0.51,
-      "archon": 0.503,
-      "legend": 0.492,
-      "ancient": 0.48,
-      "divine": 0.471
+      "archon": 0.502,
+      "legend": 0.49,
+      "ancient": 0.482,
+      "divine": 0.474
     },
     "pickByBracket": {
-      "herald": 9747,
-      "guardian": 35401,
-      "crusader": 76303,
-      "archon": 136113,
-      "legend": 147121,
-      "ancient": 79383,
-      "divine": 46034
+      "herald": 8319,
+      "guardian": 29451,
+      "crusader": 64907,
+      "archon": 115706,
+      "legend": 119421,
+      "ancient": 64397,
+      "divine": 38268
     },
     "counters": [
       "void-spirit",
-      "bristleback",
-      "puck",
+      "venomancer",
       "techies",
-      "ursa",
-      "viper"
+      "bristleback",
+      "viper",
+      "silencer"
     ],
     "weakAgainst": [
       "bane",
       "monkey-king",
-      "abaddon",
       "treant-protector",
+      "abaddon",
       "keeper-of-the-light",
-      "huskar"
+      "centaur-warrunner"
     ],
     "startItems": [
       "Gauntlets of Strength",
@@ -349,8 +321,8 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "coreItems": [
       "Blink Dagger",
-      "Blade Mail",
       "Ogre Axe",
+      "Blade Mail",
       "Broadsword",
       "Mithril Hammer"
     ]
@@ -368,32 +340,32 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Durable"
     ],
-    "overallWin": 0.496,
+    "overallWin": 0.492,
     "winByBracket": {
-      "herald": 0.474,
-      "guardian": 0.478,
-      "crusader": 0.487,
-      "archon": 0.49,
-      "legend": 0.504,
-      "ancient": 0.507,
-      "divine": 0.505
+      "herald": 0.473,
+      "guardian": 0.472,
+      "crusader": 0.48,
+      "archon": 0.487,
+      "legend": 0.495,
+      "ancient": 0.51,
+      "divine": 0.511
     },
     "pickByBracket": {
-      "herald": 1914,
-      "guardian": 6130,
-      "crusader": 11922,
-      "archon": 18539,
-      "legend": 19569,
-      "ancient": 11333,
-      "divine": 8036
+      "herald": 1840,
+      "guardian": 6111,
+      "crusader": 12845,
+      "archon": 20363,
+      "legend": 20173,
+      "ancient": 11335,
+      "divine": 7590
     },
     "counters": [
       "axe",
-      "warlock",
-      "timbersaw",
-      "dawnbreaker",
       "puck",
-      "snapfire"
+      "dawnbreaker",
+      "phoenix",
+      "tiny",
+      "techies"
     ],
     "weakAgainst": [
       "centaur-warrunner",
@@ -431,30 +403,30 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Escape"
     ],
-    "overallWin": 0.457,
+    "overallWin": 0.446,
     "winByBracket": {
-      "herald": 0.472,
-      "guardian": 0.47,
-      "crusader": 0.469,
-      "archon": 0.455,
-      "legend": 0.446,
-      "ancient": 0.459,
-      "divine": 0.464
+      "herald": 0.494,
+      "guardian": 0.465,
+      "crusader": 0.456,
+      "archon": 0.442,
+      "legend": 0.434,
+      "ancient": 0.441,
+      "divine": 0.459
     },
     "pickByBracket": {
-      "herald": 1084,
-      "guardian": 3835,
-      "crusader": 9404,
-      "archon": 20282,
-      "legend": 27669,
-      "ancient": 21326,
-      "divine": 22651
+      "herald": 1494,
+      "guardian": 6223,
+      "crusader": 16001,
+      "archon": 33945,
+      "legend": 43953,
+      "ancient": 31424,
+      "divine": 29283
     },
     "counters": [
       "bristleback",
       "weaver",
-      "shadow-shaman",
       "timbersaw",
+      "shadow-shaman",
       "warlock",
       "beastmaster"
     ],
@@ -462,9 +434,9 @@ export const HERO_DATA: readonly HeroData[] = [
       "dark-willow",
       "treant-protector",
       "underlord",
-      "dragon-knight",
+      "faceless-void",
       "phoenix",
-      "doom"
+      "ember-spirit"
     ],
     "startItems": [
       "Iron Branch",
@@ -477,9 +449,9 @@ export const HERO_DATA: readonly HeroData[] = [
     "coreItems": [
       "Blink Dagger",
       "Ogre Axe",
-      "Mithril Hammer",
       "Staff of Wizardry",
-      "Black King Bar"
+      "Mithril Hammer",
+      "Force Staff"
     ]
   },
   {
@@ -495,29 +467,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Nuker"
     ],
-    "overallWin": 0.501,
+    "overallWin": 0.508,
     "winByBracket": {
-      "herald": 0.477,
-      "guardian": 0.472,
-      "crusader": 0.486,
-      "archon": 0.489,
-      "legend": 0.499,
-      "ancient": 0.508,
-      "divine": 0.526
+      "herald": 0.476,
+      "guardian": 0.494,
+      "crusader": 0.481,
+      "archon": 0.495,
+      "legend": 0.509,
+      "ancient": 0.517,
+      "divine": 0.537
     },
     "pickByBracket": {
-      "herald": 2098,
-      "guardian": 7353,
-      "crusader": 16844,
-      "archon": 32518,
-      "legend": 41665,
-      "ancient": 29720,
-      "divine": 30361
+      "herald": 1750,
+      "guardian": 6003,
+      "crusader": 13968,
+      "archon": 25814,
+      "legend": 30836,
+      "ancient": 21945,
+      "divine": 24607
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "lifestealer",
+      "undying",
+      "shadow-shaman",
+      "ursa",
+      "clockwerk",
+      "silencer"
+    ],
+    "weakAgainst": [
+      "slark",
+      "batrider",
+      "terrorblade",
+      "earth-spirit",
+      "doom",
+      "grimstroke"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Circlet",
+      "Sage's Mask",
+      "Magic Stick",
+      "Observer Ward"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Mithril Hammer",
+      "Black King Bar",
+      "Blink Dagger",
+      "Aghanim's Scepter"
+    ]
   },
   {
     "id": "bloodseeker",
@@ -532,24 +531,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Initiator"
     ],
-    "overallWin": 0.521,
+    "overallWin": 0.524,
     "winByBracket": {
-      "herald": 0.517,
-      "guardian": 0.512,
-      "crusader": 0.521,
-      "archon": 0.517,
-      "legend": 0.528,
-      "ancient": 0.529,
+      "herald": 0.516,
+      "guardian": 0.511,
+      "crusader": 0.518,
+      "archon": 0.528,
+      "legend": 0.532,
+      "ancient": 0.526,
       "divine": 0.521
     },
     "pickByBracket": {
-      "herald": 5937,
-      "guardian": 15220,
-      "crusader": 22517,
-      "archon": 30398,
-      "legend": 26975,
-      "ancient": 13122,
-      "divine": 7172
+      "herald": 5577,
+      "guardian": 14579,
+      "crusader": 23656,
+      "archon": 32028,
+      "legend": 27024,
+      "ancient": 12457,
+      "divine": 6928
     },
     "counters": [],
     "weakAgainst": [],
@@ -580,38 +579,32 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.492,
+    "overallWin": 0.495,
     "winByBracket": {
-      "herald": 0.469,
-      "guardian": 0.476,
-      "crusader": 0.472,
+      "herald": 0.478,
+      "guardian": 0.47,
+      "crusader": 0.482,
       "archon": 0.485,
-      "legend": 0.496,
-      "ancient": 0.504,
-      "divine": 0.513
+      "legend": 0.494,
+      "ancient": 0.508,
+      "divine": 0.524
     },
     "pickByBracket": {
-      "herald": 4213,
-      "guardian": 13952,
-      "crusader": 27428,
-      "archon": 44589,
-      "legend": 48620,
-      "ancient": 30906,
-      "divine": 28761
+      "herald": 3561,
+      "guardian": 12212,
+      "crusader": 23953,
+      "archon": 38657,
+      "legend": 40111,
+      "ancient": 25018,
+      "divine": 23801
     },
-    "counters": [
-      "dark-willow",
-      "tiny",
-      "dragon-knight"
-    ],
-    "weakAgainst": [
-      "spirit-breaker"
-    ],
+    "counters": [],
+    "weakAgainst": [],
     "startItems": [
       "Observer and Sentry Wards",
       "Iron Branch",
-      "Blood Grenade",
       "Tango",
+      "Blood Grenade",
       "Boots of Speed",
       "Faerie Fire"
     ],
@@ -620,7 +613,7 @@ export const HERO_DATA: readonly HeroData[] = [
       "Essence Distiller",
       "Eul's Scepter of Divinity",
       "Drum of Endurance",
-      "Spirit Vessel"
+      "Vitality Booster"
     ]
   },
   {
@@ -637,41 +630,27 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.508,
+    "overallWin": 0.505,
     "winByBracket": {
-      "herald": 0.465,
-      "guardian": 0.51,
-      "crusader": 0.502,
-      "archon": 0.503,
-      "legend": 0.497,
-      "ancient": 0.517,
-      "divine": 0.523
+      "herald": 0.479,
+      "guardian": 0.488,
+      "crusader": 0.492,
+      "archon": 0.492,
+      "legend": 0.507,
+      "ancient": 0.509,
+      "divine": 0.526
     },
     "pickByBracket": {
-      "herald": 903,
-      "guardian": 3199,
-      "crusader": 7192,
-      "archon": 12567,
-      "legend": 15861,
-      "ancient": 11953,
-      "divine": 12031
+      "herald": 922,
+      "guardian": 2911,
+      "crusader": 6680,
+      "archon": 11781,
+      "legend": 13522,
+      "ancient": 9726,
+      "divine": 10597
     },
-    "counters": [
-      "void-spirit",
-      "centaur-warrunner",
-      "sven",
-      "slardar",
-      "dragon-knight",
-      "dark-willow"
-    ],
-    "weakAgainst": [
-      "bristleback",
-      "invoker",
-      "clockwerk",
-      "treant-protector",
-      "axe",
-      "beastmaster"
-    ],
+    "counters": [],
+    "weakAgainst": [],
     "startItems": [],
     "coreItems": []
   },
@@ -688,29 +667,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Nuker"
     ],
-    "overallWin": 0.492,
+    "overallWin": 0.493,
     "winByBracket": {
-      "herald": 0.536,
-      "guardian": 0.524,
-      "crusader": 0.508,
+      "herald": 0.533,
+      "guardian": 0.526,
+      "crusader": 0.506,
       "archon": 0.491,
-      "legend": 0.479,
-      "ancient": 0.464,
-      "divine": 0.458
+      "legend": 0.481,
+      "ancient": 0.469,
+      "divine": 0.455
     },
     "pickByBracket": {
-      "herald": 8525,
-      "guardian": 27335,
-      "crusader": 47271,
-      "archon": 64675,
-      "legend": 54431,
-      "ancient": 25314,
-      "divine": 14787
+      "herald": 7376,
+      "guardian": 24014,
+      "crusader": 41989,
+      "archon": 56578,
+      "legend": 44478,
+      "ancient": 20052,
+      "divine": 11362
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "brewmaster",
+      "templar-assassin",
+      "skywrath-mage",
+      "sand-king",
+      "razor",
+      "techies"
+    ],
+    "weakAgainst": [
+      "batrider",
+      "keeper-of-the-light",
+      "clockwerk",
+      "phoenix",
+      "alchemist",
+      "muerta"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Gauntlets of Strength",
+      "Tango",
+      "Circlet",
+      "Magic Stick",
+      "Enchanted Mango"
+    ],
+    "coreItems": [
+      "Aghanim's Shard",
+      "Ogre Axe",
+      "Blade of Alacrity",
+      "Sange",
+      "Platemail"
+    ]
   },
   {
     "id": "broodmother",
@@ -725,24 +731,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.519,
+    "overallWin": 0.515,
     "winByBracket": {
-      "herald": 0.514,
-      "guardian": 0.511,
+      "herald": 0.513,
+      "guardian": 0.51,
       "crusader": 0.514,
-      "archon": 0.519,
-      "legend": 0.522,
-      "ancient": 0.523,
-      "divine": 0.526
+      "archon": 0.508,
+      "legend": 0.52,
+      "ancient": 0.52,
+      "divine": 0.52
     },
     "pickByBracket": {
-      "herald": 4093,
-      "guardian": 12389,
-      "crusader": 22416,
-      "archon": 33653,
-      "legend": 31322,
-      "ancient": 16937,
-      "divine": 13431
+      "herald": 3610,
+      "guardian": 11282,
+      "crusader": 20476,
+      "archon": 28864,
+      "legend": 25521,
+      "ancient": 13758,
+      "divine": 10438
     },
     "counters": [],
     "weakAgainst": [],
@@ -778,27 +784,54 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.472,
     "winByBracket": {
-      "herald": 0.499,
-      "guardian": 0.5,
-      "crusader": 0.483,
-      "archon": 0.476,
-      "legend": 0.463,
+      "herald": 0.48,
+      "guardian": 0.504,
+      "crusader": 0.481,
+      "archon": 0.475,
+      "legend": 0.466,
       "ancient": 0.463,
-      "divine": 0.457
+      "divine": 0.45
     },
     "pickByBracket": {
-      "herald": 2344,
-      "guardian": 7925,
-      "crusader": 17642,
-      "archon": 32664,
-      "legend": 35979,
-      "ancient": 18640,
-      "divine": 9220
+      "herald": 1946,
+      "guardian": 7309,
+      "crusader": 15650,
+      "archon": 29254,
+      "legend": 30176,
+      "ancient": 15260,
+      "divine": 7603
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "bane",
+      "weaver",
+      "terrorblade",
+      "puck",
+      "ancient-apparition",
+      "zeus"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "brewmaster",
+      "witch-doctor",
+      "primal-beast",
+      "sniper",
+      "pudge"
+    ],
+    "startItems": [
+      "Gauntlets of Strength",
+      "Iron Branch",
+      "Ring of Protection",
+      "Tango",
+      "Faerie Fire",
+      "Circlet"
+    ],
+    "coreItems": [
+      "Ring of Tarrasque",
+      "Blink Dagger",
+      "Reaver",
+      "Heart of Tarrasque",
+      "Platemail"
+    ]
   },
   {
     "id": "chaos-knight",
@@ -814,53 +847,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Initiator"
     ],
-    "overallWin": 0.493,
+    "overallWin": 0.5,
     "winByBracket": {
-      "herald": 0.517,
-      "guardian": 0.511,
+      "herald": 0.514,
+      "guardian": 0.517,
       "crusader": 0.5,
-      "archon": 0.49,
-      "legend": 0.491,
-      "ancient": 0.483,
-      "divine": 0.487
+      "archon": 0.5,
+      "legend": 0.493,
+      "ancient": 0.499,
+      "divine": 0.498
     },
     "pickByBracket": {
-      "herald": 5709,
-      "guardian": 19157,
-      "crusader": 36957,
-      "archon": 56883,
-      "legend": 55883,
-      "ancient": 30169,
-      "divine": 19584
+      "herald": 4264,
+      "guardian": 13441,
+      "crusader": 25317,
+      "archon": 36526,
+      "legend": 32589,
+      "ancient": 16687,
+      "divine": 10810
     },
-    "counters": [
-      "templar-assassin",
-      "pudge",
-      "lion"
-    ],
-    "weakAgainst": [
-      "invoker",
-      "jakiro",
-      "sniper",
-      "luna",
-      "ogre-magi",
-      "crystal-maiden"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Gauntlets of Strength",
-      "Tango",
-      "Magic Stick",
-      "Quelling Blade",
-      "Circlet"
-    ],
-    "coreItems": [
-      "Armlet of Mordiggian",
-      "Blitz Knuckles",
-      "Oblivion Staff",
-      "Ogre Axe",
-      "Claymore"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "chen",
@@ -873,51 +882,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Support",
       "Pusher"
     ],
-    "overallWin": 0.5,
+    "overallWin": 0.502,
     "winByBracket": {
-      "herald": 0.488,
-      "guardian": 0.474,
-      "crusader": 0.476,
-      "archon": 0.483,
-      "legend": 0.491,
-      "ancient": 0.509,
-      "divine": 0.54
+      "herald": 0.455,
+      "guardian": 0.467,
+      "crusader": 0.484,
+      "archon": 0.48,
+      "legend": 0.502,
+      "ancient": 0.517,
+      "divine": 0.535
     },
     "pickByBracket": {
-      "herald": 637,
-      "guardian": 2339,
-      "crusader": 5488,
-      "archon": 10207,
-      "legend": 12600,
-      "ancient": 8992,
-      "divine": 10236
+      "herald": 706,
+      "guardian": 2643,
+      "crusader": 6093,
+      "archon": 10597,
+      "legend": 11526,
+      "ancient": 8084,
+      "divine": 9974
     },
-    "counters": [
-      "ring-master",
-      "tiny",
-      "slardar",
-      "warlock",
-      "beastmaster",
-      "shadow-demon"
-    ],
-    "weakAgainst": [
-      "puck"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Tango",
-      "Blood Grenade",
-      "Sentry Ward",
-      "Smoke of Deceit",
-      "Observer and Sentry Wards"
-    ],
-    "coreItems": [
-      "Arcane Boots",
-      "Mekansm",
-      "Drum of Endurance",
-      "Guardian Greaves",
-      "Pavise"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "clinkz",
@@ -931,44 +918,44 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Pusher"
     ],
-    "overallWin": 0.517,
+    "overallWin": 0.516,
     "winByBracket": {
-      "herald": 0.51,
-      "guardian": 0.506,
-      "crusader": 0.508,
-      "archon": 0.515,
-      "legend": 0.52,
-      "ancient": 0.525,
-      "divine": 0.531
+      "herald": 0.503,
+      "guardian": 0.508,
+      "crusader": 0.505,
+      "archon": 0.51,
+      "legend": 0.522,
+      "ancient": 0.53,
+      "divine": 0.528
     },
     "pickByBracket": {
-      "herald": 6425,
-      "guardian": 18938,
-      "crusader": 31241,
-      "archon": 45733,
-      "legend": 45276,
-      "ancient": 25646,
-      "divine": 18112
+      "herald": 5710,
+      "guardian": 16927,
+      "crusader": 28835,
+      "archon": 42598,
+      "legend": 41192,
+      "ancient": 24077,
+      "divine": 18143
     },
     "counters": [
       "clockwerk",
       "skywrath-mage",
-      "jakiro",
       "snapfire",
       "lion",
+      "jakiro",
       "gyrocopter"
     ],
     "weakAgainst": [
       "spirit-breaker",
       "pudge",
-      "kez",
       "templar-assassin",
+      "kez",
       "razor",
       "crystal-maiden"
     ],
     "startItems": [
-      "Iron Branch",
       "Faerie Fire",
+      "Iron Branch",
       "Magic Wand",
       "Tango",
       "Circlet",
@@ -997,29 +984,29 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.491,
     "winByBracket": {
-      "herald": 0.512,
-      "guardian": 0.501,
-      "crusader": 0.498,
-      "archon": 0.489,
-      "legend": 0.483,
-      "ancient": 0.496,
-      "divine": 0.492
+      "herald": 0.494,
+      "guardian": 0.503,
+      "crusader": 0.497,
+      "archon": 0.487,
+      "legend": 0.485,
+      "ancient": 0.49,
+      "divine": 0.5
     },
     "pickByBracket": {
-      "herald": 1768,
-      "guardian": 5688,
-      "crusader": 12248,
-      "archon": 23180,
-      "legend": 29721,
-      "ancient": 19785,
-      "divine": 14141
+      "herald": 1414,
+      "guardian": 5103,
+      "crusader": 11144,
+      "archon": 20712,
+      "legend": 24659,
+      "ancient": 16532,
+      "divine": 12130
     },
     "counters": [
       "tidehunter",
       "bristleback",
+      "silencer",
       "primal-beast",
       "queen-of-pain",
-      "silencer",
       "underlord"
     ],
     "weakAgainst": [
@@ -1027,8 +1014,8 @@ export const HERO_DATA: readonly HeroData[] = [
       "shadow-demon",
       "beastmaster",
       "nature-s-prophet",
-      "keeper-of-the-light",
-      "monkey-king"
+      "monkey-king",
+      "keeper-of-the-light"
     ],
     "startItems": [
       "Iron Branch",
@@ -1058,39 +1045,39 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.524,
+    "overallWin": 0.526,
     "winByBracket": {
-      "herald": 0.542,
-      "guardian": 0.543,
-      "crusader": 0.531,
-      "archon": 0.528,
-      "legend": 0.522,
-      "ancient": 0.512,
-      "divine": 0.507
+      "herald": 0.549,
+      "guardian": 0.542,
+      "crusader": 0.535,
+      "archon": 0.53,
+      "legend": 0.52,
+      "ancient": 0.513,
+      "divine": 0.509
     },
     "pickByBracket": {
-      "herald": 11685,
-      "guardian": 41785,
-      "crusader": 81096,
-      "archon": 129830,
-      "legend": 130478,
-      "ancient": 70675,
-      "divine": 40753
+      "herald": 9854,
+      "guardian": 34760,
+      "crusader": 70082,
+      "archon": 111912,
+      "legend": 108967,
+      "ancient": 58551,
+      "divine": 34598
     },
     "counters": [
-      "underlord",
-      "slardar",
       "chaos-knight",
+      "slardar",
+      "underlord",
+      "necrophos",
       "mars",
-      "enchantress",
-      "vengeful-spirit"
+      "lich"
     ],
     "weakAgainst": [
       "templar-assassin",
-      "techies",
       "windranger",
+      "techies",
+      "snapfire",
       "sven",
-      "shadow-shaman",
       "spirit-breaker"
     ],
     "startItems": [
@@ -1121,30 +1108,30 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Disabler"
     ],
-    "overallWin": 0.498,
+    "overallWin": 0.496,
     "winByBracket": {
-      "herald": 0.485,
-      "guardian": 0.49,
-      "crusader": 0.49,
-      "archon": 0.491,
-      "legend": 0.5,
+      "herald": 0.474,
+      "guardian": 0.497,
+      "crusader": 0.492,
+      "archon": 0.49,
+      "legend": 0.488,
       "ancient": 0.506,
-      "divine": 0.509
+      "divine": 0.512
     },
     "pickByBracket": {
-      "herald": 1591,
-      "guardian": 5578,
-      "crusader": 11665,
-      "archon": 20511,
-      "legend": 23844,
-      "ancient": 16141,
-      "divine": 14866
+      "herald": 1526,
+      "guardian": 5297,
+      "crusader": 12169,
+      "archon": 20900,
+      "legend": 23439,
+      "ancient": 15726,
+      "divine": 14099
     },
     "counters": [
       "underlord",
       "mars",
       "tusk",
-      "rubick"
+      "ring-master"
     ],
     "weakAgainst": [
       "phoenix",
@@ -1156,11 +1143,11 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "startItems": [
       "Iron Branch",
-      "Tango",
       "Circlet",
+      "Tango",
       "Mantle of Intelligence",
-      "Sage's Mask",
-      "Faerie Fire"
+      "Faerie Fire",
+      "Sage's Mask"
     ],
     "coreItems": [
       "Platemail",
@@ -1183,24 +1170,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Escape"
     ],
-    "overallWin": 0.489,
+    "overallWin": 0.485,
     "winByBracket": {
-      "herald": 0.461,
-      "guardian": 0.473,
-      "crusader": 0.474,
-      "archon": 0.483,
-      "legend": 0.492,
-      "ancient": 0.498,
-      "divine": 0.504
+      "herald": 0.474,
+      "guardian": 0.472,
+      "crusader": 0.477,
+      "archon": 0.48,
+      "legend": 0.486,
+      "ancient": 0.493,
+      "divine": 0.499
     },
     "pickByBracket": {
-      "herald": 3960,
-      "guardian": 13205,
-      "crusader": 26307,
-      "archon": 46848,
-      "legend": 55993,
-      "ancient": 36982,
-      "divine": 32220
+      "herald": 3544,
+      "guardian": 12294,
+      "crusader": 25535,
+      "archon": 44251,
+      "legend": 49542,
+      "ancient": 32379,
+      "divine": 27582
     },
     "counters": [],
     "weakAgainst": [],
@@ -1218,48 +1205,48 @@ export const HERO_DATA: readonly HeroData[] = [
       "Carry",
       "Durable"
     ],
-    "overallWin": 0.516,
+    "overallWin": 0.513,
     "winByBracket": {
-      "herald": 0.49,
-      "guardian": 0.507,
+      "herald": 0.522,
+      "guardian": 0.513,
       "crusader": 0.513,
-      "archon": 0.52,
-      "legend": 0.519,
-      "ancient": 0.516,
-      "divine": 0.512
+      "archon": 0.519,
+      "legend": 0.514,
+      "ancient": 0.512,
+      "divine": 0.506
     },
     "pickByBracket": {
-      "herald": 2651,
-      "guardian": 9658,
-      "crusader": 23149,
-      "archon": 47570,
-      "legend": 63400,
-      "ancient": 43137,
-      "divine": 31842
+      "herald": 2411,
+      "guardian": 8674,
+      "crusader": 20320,
+      "archon": 42443,
+      "legend": 55061,
+      "ancient": 36670,
+      "divine": 28104
     },
     "counters": [
       "lina",
       "monkey-king",
       "shadow-shaman",
       "ogre-magi",
-      "underlord",
+      "ursa",
       "jakiro"
     ],
     "weakAgainst": [
       "treant-protector",
       "spirit-breaker",
-      "faceless-void",
       "keeper-of-the-light",
-      "bane",
+      "timbersaw",
+      "faceless-void",
       "winter-wyvern"
     ],
     "startItems": [
-      "Gauntlets of Strength",
       "Iron Branch",
+      "Gauntlets of Strength",
       "Tango",
       "Circlet",
-      "Quelling Blade",
-      "Magic Stick"
+      "Magic Stick",
+      "Quelling Blade"
     ],
     "coreItems": [
       "Ogre Axe",
@@ -1281,48 +1268,48 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.535,
+    "overallWin": 0.534,
     "winByBracket": {
-      "herald": 0.517,
-      "guardian": 0.511,
-      "crusader": 0.527,
-      "archon": 0.535,
+      "herald": 0.511,
+      "guardian": 0.522,
+      "crusader": 0.522,
+      "archon": 0.531,
       "legend": 0.538,
-      "ancient": 0.54,
+      "ancient": 0.539,
       "divine": 0.54
     },
     "pickByBracket": {
-      "herald": 4555,
-      "guardian": 19195,
-      "crusader": 44853,
-      "archon": 86215,
-      "legend": 104821,
-      "ancient": 66789,
-      "divine": 53312
+      "herald": 3769,
+      "guardian": 15536,
+      "crusader": 36929,
+      "archon": 68466,
+      "legend": 78610,
+      "ancient": 50591,
+      "divine": 40245
     },
     "counters": [
-      "disruptor",
       "shadow-fiend",
+      "axe",
       "jakiro",
-      "tiny",
-      "beastmaster",
-      "warlock"
+      "disruptor",
+      "warlock",
+      "tiny"
     ],
     "weakAgainst": [
       "terrorblade",
-      "shadow-demon",
       "witch-doctor",
-      "centaur-warrunner",
+      "shadow-demon",
       "ember-spirit",
-      "dragon-knight"
+      "dragon-knight",
+      "brewmaster"
     ],
     "startItems": [
       "Iron Branch",
+      "Observer and Sentry Wards",
       "Tango",
       "Blood Grenade",
-      "Observer and Sentry Wards",
       "Smoke of Deceit",
-      "Faerie Fire"
+      "Sentry Ward"
     ],
     "coreItems": [
       "Holy Locket",
@@ -1345,29 +1332,52 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.457,
+    "overallWin": 0.464,
     "winByBracket": {
-      "herald": 0.463,
-      "guardian": 0.471,
-      "crusader": 0.461,
-      "archon": 0.462,
-      "legend": 0.457,
-      "ancient": 0.45,
-      "divine": 0.445
+      "herald": 0.478,
+      "guardian": 0.462,
+      "crusader": 0.469,
+      "archon": 0.464,
+      "legend": 0.463,
+      "ancient": 0.46,
+      "divine": 0.461
     },
     "pickByBracket": {
-      "herald": 5596,
-      "guardian": 16388,
-      "crusader": 30576,
-      "archon": 53085,
-      "legend": 61136,
-      "ancient": 36533,
-      "divine": 26015
+      "herald": 4734,
+      "guardian": 13120,
+      "crusader": 23633,
+      "archon": 38844,
+      "legend": 41069,
+      "ancient": 23791,
+      "divine": 16942
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "ogre-magi",
+      "dragon-knight"
+    ],
+    "weakAgainst": [
+      "hoodwink",
+      "lion",
+      "rubick",
+      "shadow-fiend",
+      "jakiro",
+      "skywrath-mage"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Circlet",
+      "Faerie Fire",
+      "Observer Ward",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Staff of Wizardry",
+      "Ogre Axe",
+      "Vitality Booster",
+      "Eul's Scepter of Divinity",
+      "Mithril Hammer"
+    ]
   },
   {
     "id": "disruptor",
@@ -1382,29 +1392,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Initiator"
     ],
-    "overallWin": 0.516,
+    "overallWin": 0.514,
     "winByBracket": {
-      "herald": 0.514,
-      "guardian": 0.501,
-      "crusader": 0.506,
-      "archon": 0.51,
-      "legend": 0.52,
-      "ancient": 0.522,
-      "divine": 0.52
+      "herald": 0.501,
+      "guardian": 0.506,
+      "crusader": 0.505,
+      "archon": 0.511,
+      "legend": 0.514,
+      "ancient": 0.518,
+      "divine": 0.519
     },
     "pickByBracket": {
-      "herald": 2819,
-      "guardian": 11504,
-      "crusader": 28423,
-      "archon": 60830,
-      "legend": 82039,
-      "ancient": 54402,
-      "divine": 41625
+      "herald": 2413,
+      "guardian": 10144,
+      "crusader": 25751,
+      "archon": 55948,
+      "legend": 72328,
+      "ancient": 46968,
+      "divine": 36712
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "phantom-assassin",
+      "medusa",
+      "bristleback",
+      "night-stalker",
+      "grimstroke",
+      "sven"
+    ],
+    "weakAgainst": [
+      "ancient-apparition",
+      "kez",
+      "treant-protector",
+      "drow-ranger",
+      "techies",
+      "terrorblade"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Smoke of Deceit",
+      "Faerie Fire"
+    ],
+    "coreItems": [
+      "Arcane Boots",
+      "Blink Dagger",
+      "Pavise",
+      "Staff of Wizardry",
+      "Ghost Scepter"
+    ]
   },
   {
     "id": "doom",
@@ -1420,56 +1457,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Nuker"
     ],
-    "overallWin": 0.464,
+    "overallWin": 0.468,
     "winByBracket": {
-      "herald": 0.472,
-      "guardian": 0.458,
-      "crusader": 0.453,
-      "archon": 0.457,
-      "legend": 0.461,
-      "ancient": 0.47,
-      "divine": 0.481
+      "herald": 0.476,
+      "guardian": 0.467,
+      "crusader": 0.449,
+      "archon": 0.459,
+      "legend": 0.467,
+      "ancient": 0.479,
+      "divine": 0.486
     },
     "pickByBracket": {
-      "herald": 2153,
-      "guardian": 7566,
-      "crusader": 17008,
-      "archon": 32820,
-      "legend": 41772,
-      "ancient": 27297,
-      "divine": 21389
+      "herald": 1758,
+      "guardian": 6152,
+      "crusader": 14075,
+      "archon": 27475,
+      "legend": 33486,
+      "ancient": 22376,
+      "divine": 18381
     },
-    "counters": [
-      "lifestealer",
-      "medusa",
-      "silencer",
-      "timbersaw",
-      "pudge",
-      "ursa"
-    ],
-    "weakAgainst": [
-      "treant-protector",
-      "largo",
-      "keeper-of-the-light",
-      "dragon-knight",
-      "clinkz",
-      "kez"
-    ],
-    "startItems": [
-      "Gauntlets of Strength",
-      "Iron Branch",
-      "Tango",
-      "Circlet",
-      "Magic Stick",
-      "Quelling Blade"
-    ],
-    "coreItems": [
-      "Blink Dagger",
-      "Ogre Axe",
-      "Aghanim's Shard",
-      "Mithril Hammer",
-      "Drum of Endurance"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "dragon-knight",
@@ -1488,27 +1498,54 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.5,
     "winByBracket": {
-      "herald": 0.512,
-      "guardian": 0.512,
-      "crusader": 0.506,
+      "herald": 0.529,
+      "guardian": 0.511,
+      "crusader": 0.511,
       "archon": 0.503,
-      "legend": 0.499,
-      "ancient": 0.494,
-      "divine": 0.491
+      "legend": 0.496,
+      "ancient": 0.493,
+      "divine": 0.488
     },
     "pickByBracket": {
-      "herald": 5205,
-      "guardian": 17914,
-      "crusader": 39610,
-      "archon": 73600,
-      "legend": 84338,
-      "ancient": 50684,
-      "divine": 35685
+      "herald": 4262,
+      "guardian": 15267,
+      "crusader": 33657,
+      "archon": 60298,
+      "legend": 64819,
+      "ancient": 37661,
+      "divine": 26452
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "sand-king",
+      "dazzle",
+      "doom",
+      "magnus",
+      "morphling",
+      "ring-master"
+    ],
+    "weakAgainst": [
+      "pugna",
+      "viper",
+      "abaddon",
+      "monkey-king",
+      "void-spirit",
+      "phoenix"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Gauntlets of Strength",
+      "Magic Stick",
+      "Circlet",
+      "Observer Ward",
+      "Tango"
+    ],
+    "coreItems": [
+      "Blink Dagger",
+      "Ogre Axe",
+      "Aghanim's Shard",
+      "Mithril Hammer",
+      "Black King Bar"
+    ]
   },
   {
     "id": "drow-ranger",
@@ -1524,38 +1561,38 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.485,
     "winByBracket": {
-      "herald": 0.488,
-      "guardian": 0.492,
-      "crusader": 0.485,
-      "archon": 0.489,
-      "legend": 0.485,
+      "herald": 0.486,
+      "guardian": 0.488,
+      "crusader": 0.489,
+      "archon": 0.486,
+      "legend": 0.486,
       "ancient": 0.482,
-      "divine": 0.471
+      "divine": 0.476
     },
     "pickByBracket": {
-      "herald": 10461,
-      "guardian": 32670,
-      "crusader": 62979,
-      "archon": 102452,
-      "legend": 103344,
-      "ancient": 52053,
-      "divine": 26253
+      "herald": 9196,
+      "guardian": 28566,
+      "crusader": 54781,
+      "archon": 88837,
+      "legend": 84117,
+      "ancient": 42227,
+      "divine": 21638
     },
     "counters": [
       "pudge",
       "underlord",
       "disruptor",
       "phoenix",
-      "lich",
-      "kez"
+      "kez",
+      "lich"
     ],
     "weakAgainst": [
       "treant-protector",
       "largo",
+      "mars",
+      "clockwerk",
       "hoodwink",
-      "timbersaw",
-      "dark-willow",
-      "mars"
+      "timbersaw"
     ],
     "startItems": [
       "Iron Branch",
@@ -1587,27 +1624,41 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Durable"
     ],
-    "overallWin": 0.469,
+    "overallWin": 0.47,
     "winByBracket": {
-      "herald": 0.441,
-      "guardian": 0.441,
-      "crusader": 0.45,
-      "archon": 0.462,
-      "legend": 0.473,
-      "ancient": 0.479,
-      "divine": 0.481
+      "herald": 0.442,
+      "guardian": 0.442,
+      "crusader": 0.456,
+      "archon": 0.46,
+      "legend": 0.475,
+      "ancient": 0.48,
+      "divine": 0.479
     },
     "pickByBracket": {
-      "herald": 1018,
-      "guardian": 3568,
-      "crusader": 8305,
-      "archon": 17562,
-      "legend": 24013,
-      "ancient": 17385,
-      "divine": 14396
+      "herald": 813,
+      "guardian": 2959,
+      "crusader": 6953,
+      "archon": 14685,
+      "legend": 19005,
+      "ancient": 14072,
+      "divine": 11308
     },
-    "counters": [],
-    "weakAgainst": [],
+    "counters": [
+      "pudge",
+      "rubick",
+      "slardar",
+      "lina",
+      "dawnbreaker",
+      "lion"
+    ],
+    "weakAgainst": [
+      "slark",
+      "storm-spirit",
+      "techies",
+      "brewmaster",
+      "ember-spirit",
+      "necrophos"
+    ],
     "startItems": [],
     "coreItems": []
   },
@@ -1624,52 +1675,51 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.509,
+    "overallWin": 0.507,
     "winByBracket": {
-      "herald": 0.502,
-      "guardian": 0.496,
-      "crusader": 0.502,
-      "archon": 0.505,
-      "legend": 0.512,
-      "ancient": 0.516,
-      "divine": 0.516
+      "herald": 0.498,
+      "guardian": 0.494,
+      "crusader": 0.499,
+      "archon": 0.504,
+      "legend": 0.508,
+      "ancient": 0.512,
+      "divine": 0.52
     },
     "pickByBracket": {
-      "herald": 11796,
-      "guardian": 41888,
-      "crusader": 88164,
-      "archon": 159967,
-      "legend": 192215,
-      "ancient": 119093,
-      "divine": 87339
+      "herald": 10258,
+      "guardian": 35422,
+      "crusader": 74676,
+      "archon": 133402,
+      "legend": 153077,
+      "ancient": 96210,
+      "divine": 73160
     },
     "counters": [
       "witch-doctor",
-      "dragon-knight",
-      "invoker",
-      "dark-willow"
+      "dark-willow",
+      "invoker"
     ],
     "weakAgainst": [
       "shadow-fiend",
       "pangolier",
       "hoodwink",
       "rubick",
-      "ember-spirit"
+      "techies"
     ],
     "startItems": [
       "Iron Branch",
       "Tango",
       "Observer Ward",
       "Enchanted Mango",
-      "Faerie Fire",
+      "Sentry Ward",
       "Gauntlets of Strength"
     ],
     "coreItems": [
+      "Ogre Axe",
       "Blink Dagger",
-      "Aghanim's Shard",
       "Staff of Wizardry",
-      "Boots of Travel",
-      "Kaya"
+      "Power Treads",
+      "Blade of Alacrity"
     ]
   },
   {
@@ -1685,29 +1735,42 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Durable"
     ],
-    "overallWin": 0.503,
+    "overallWin": 0.501,
     "winByBracket": {
-      "herald": 0.502,
-      "guardian": 0.487,
-      "crusader": 0.496,
-      "archon": 0.495,
+      "herald": 0.465,
+      "guardian": 0.477,
+      "crusader": 0.487,
+      "archon": 0.498,
       "legend": 0.508,
-      "ancient": 0.521,
-      "divine": 0.508
+      "ancient": 0.522,
+      "divine": 0.515
     },
     "pickByBracket": {
-      "herald": 1505,
-      "guardian": 5093,
-      "crusader": 10658,
-      "archon": 16809,
-      "legend": 16764,
-      "ancient": 10437,
-      "divine": 8476
+      "herald": 1338,
+      "guardian": 4539,
+      "crusader": 9328,
+      "archon": 14837,
+      "legend": 13922,
+      "ancient": 8196,
+      "divine": 6530
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Sentry Ward",
+      "Wind Lace"
+    ],
+    "coreItems": [
+      "Staff of Wizardry",
+      "Ogre Axe",
+      "Drum of Endurance",
+      "Point Booster",
+      "Pavise"
+    ]
   },
   {
     "id": "ember-spirit",
@@ -1725,27 +1788,40 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.475,
     "winByBracket": {
-      "herald": 0.443,
-      "guardian": 0.453,
-      "crusader": 0.459,
-      "archon": 0.464,
-      "legend": 0.477,
+      "herald": 0.433,
+      "guardian": 0.447,
+      "crusader": 0.46,
+      "archon": 0.467,
+      "legend": 0.479,
       "ancient": 0.488,
-      "divine": 0.493
+      "divine": 0.496
     },
     "pickByBracket": {
-      "herald": 2062,
-      "guardian": 7476,
-      "crusader": 16142,
-      "archon": 30465,
-      "legend": 38839,
-      "ancient": 25821,
-      "divine": 19494
+      "herald": 1905,
+      "guardian": 6479,
+      "crusader": 13971,
+      "archon": 25906,
+      "legend": 30963,
+      "ancient": 20749,
+      "divine": 16382
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Faerie Fire",
+      "Observer Ward",
+      "Quelling Blade",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Spirit Vessel",
+      "Ogre Axe",
+      "Diadem",
+      "Mithril Hammer",
+      "Aghanim's Shard"
+    ]
   },
   {
     "id": "enchantress",
@@ -1760,47 +1836,33 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Disabler"
     ],
-    "overallWin": 0.49,
+    "overallWin": 0.487,
     "winByBracket": {
-      "herald": 0.493,
-      "guardian": 0.498,
-      "crusader": 0.49,
-      "archon": 0.49,
-      "legend": 0.485,
-      "ancient": 0.499,
-      "divine": 0.484
+      "herald": 0.505,
+      "guardian": 0.484,
+      "crusader": 0.486,
+      "archon": 0.495,
+      "legend": 0.483,
+      "ancient": 0.481,
+      "divine": 0.486
     },
     "pickByBracket": {
-      "herald": 3395,
-      "guardian": 9420,
-      "crusader": 15352,
-      "archon": 20790,
-      "legend": 20927,
-      "ancient": 13812,
-      "divine": 11867
+      "herald": 3388,
+      "guardian": 9559,
+      "crusader": 16727,
+      "archon": 23038,
+      "legend": 20290,
+      "ancient": 12099,
+      "divine": 9732
     },
-    "counters": [
-      "void-spirit",
-      "ring-master",
-      "ursa",
-      "queen-of-pain",
-      "jakiro",
-      "techies"
-    ],
-    "weakAgainst": [
-      "keeper-of-the-light",
-      "kez",
-      "phoenix",
-      "tiny",
-      "slardar",
-      "crystal-maiden"
-    ],
+    "counters": [],
+    "weakAgainst": [],
     "startItems": [
       "Iron Branch",
       "Tango",
+      "Observer and Sentry Wards",
       "Blood Grenade",
       "Faerie Fire",
-      "Observer and Sentry Wards",
       "Smoke of Deceit"
     ],
     "coreItems": [
@@ -1823,26 +1885,33 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Pusher"
     ],
-    "overallWin": 0.485,
+    "overallWin": 0.482,
     "winByBracket": {
-      "herald": 0.467,
-      "guardian": 0.482,
-      "crusader": 0.48,
-      "archon": 0.484,
+      "herald": 0.471,
+      "guardian": 0.484,
+      "crusader": 0.474,
+      "archon": 0.475,
       "legend": 0.48,
-      "ancient": 0.488,
-      "divine": 0.515
+      "ancient": 0.49,
+      "divine": 0.513
     },
     "pickByBracket": {
-      "herald": 2559,
-      "guardian": 8458,
-      "crusader": 16691,
-      "archon": 26583,
-      "legend": 26734,
-      "ancient": 14214,
-      "divine": 9541
+      "herald": 2250,
+      "guardian": 7656,
+      "crusader": 16225,
+      "archon": 25898,
+      "legend": 24691,
+      "ancient": 12895,
+      "divine": 8911
     },
-    "counters": [],
+    "counters": [
+      "tiny",
+      "shadow-fiend",
+      "windranger",
+      "rubick",
+      "gyrocopter",
+      "tusk"
+    ],
     "weakAgainst": [],
     "startItems": [],
     "coreItems": []
@@ -1861,29 +1930,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Durable"
     ],
-    "overallWin": 0.501,
+    "overallWin": 0.507,
     "winByBracket": {
-      "herald": 0.491,
-      "guardian": 0.492,
+      "herald": 0.505,
+      "guardian": 0.504,
       "crusader": 0.497,
-      "archon": 0.496,
-      "legend": 0.504,
-      "ancient": 0.505,
-      "divine": 0.521
+      "archon": 0.5,
+      "legend": 0.508,
+      "ancient": 0.516,
+      "divine": 0.526
     },
     "pickByBracket": {
-      "herald": 5576,
-      "guardian": 19815,
-      "crusader": 40018,
-      "archon": 67277,
-      "legend": 68977,
-      "ancient": 36308,
-      "divine": 22505
+      "herald": 5332,
+      "guardian": 19209,
+      "crusader": 41569,
+      "archon": 71587,
+      "legend": 74492,
+      "ancient": 41513,
+      "divine": 29910
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "dawnbreaker",
+      "ursa",
+      "silencer",
+      "disruptor",
+      "puck",
+      "razor"
+    ],
+    "weakAgainst": [
+      "lion",
+      "ogre-magi",
+      "rubick",
+      "warlock",
+      "tusk",
+      "queen-of-pain"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Quelling Blade",
+      "Tango",
+      "Magic Stick",
+      "Circlet",
+      "Faerie Fire"
+    ],
+    "coreItems": [
+      "Broadsword",
+      "Blade of Alacrity",
+      "Battle Fury",
+      "Yasha",
+      "Diadem"
+    ]
   },
   {
     "id": "grimstroke",
@@ -1898,24 +1994,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Escape"
     ],
-    "overallWin": 0.531,
+    "overallWin": 0.525,
     "winByBracket": {
-      "herald": 0.506,
-      "guardian": 0.523,
-      "crusader": 0.524,
+      "herald": 0.508,
+      "guardian": 0.513,
+      "crusader": 0.512,
       "archon": 0.526,
-      "legend": 0.532,
-      "ancient": 0.536,
-      "divine": 0.535
+      "legend": 0.528,
+      "ancient": 0.529,
+      "divine": 0.527
     },
     "pickByBracket": {
-      "herald": 2899,
-      "guardian": 11895,
-      "crusader": 29791,
-      "archon": 64664,
-      "legend": 90055,
-      "ancient": 62638,
-      "divine": 53358
+      "herald": 2381,
+      "guardian": 10038,
+      "crusader": 24799,
+      "archon": 54750,
+      "legend": 73581,
+      "ancient": 51438,
+      "divine": 44780
     },
     "counters": [],
     "weakAgainst": [],
@@ -1934,56 +2030,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.45,
+    "overallWin": 0.453,
     "winByBracket": {
-      "herald": 0.465,
-      "guardian": 0.446,
-      "crusader": 0.451,
-      "archon": 0.45,
-      "legend": 0.456,
-      "ancient": 0.449,
-      "divine": 0.437
+      "herald": 0.457,
+      "guardian": 0.449,
+      "crusader": 0.446,
+      "archon": 0.455,
+      "legend": 0.455,
+      "ancient": 0.455,
+      "divine": 0.451
     },
     "pickByBracket": {
-      "herald": 1994,
-      "guardian": 6565,
-      "crusader": 15564,
-      "archon": 32670,
-      "legend": 42238,
-      "ancient": 26854,
-      "divine": 17031
+      "herald": 1831,
+      "guardian": 5937,
+      "crusader": 14039,
+      "archon": 29107,
+      "legend": 35660,
+      "ancient": 21590,
+      "divine": 14359
     },
-    "counters": [
-      "luna",
-      "void-spirit",
-      "templar-assassin",
-      "abaddon",
-      "disruptor",
-      "lion"
-    ],
-    "weakAgainst": [
-      "treant-protector",
-      "razor",
-      "pudge",
-      "shadow-demon",
-      "keeper-of-the-light",
-      "enigma"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Faerie Fire",
-      "Tango",
-      "Circlet",
-      "Observer and Sentry Wards",
-      "Blood Grenade"
-    ],
-    "coreItems": [
-      "Blade of Alacrity",
-      "Aghanim's Shard",
-      "Diadem",
-      "Staff of Wizardry",
-      "Ogre Axe"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "hoodwink",
@@ -1998,24 +2067,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Disabler"
     ],
-    "overallWin": 0.475,
+    "overallWin": 0.472,
     "winByBracket": {
-      "herald": 0.469,
-      "guardian": 0.472,
-      "crusader": 0.475,
-      "archon": 0.477,
-      "legend": 0.475,
+      "herald": 0.463,
+      "guardian": 0.471,
+      "crusader": 0.473,
+      "archon": 0.472,
+      "legend": 0.472,
       "ancient": 0.475,
-      "divine": 0.474
+      "divine": 0.473
     },
     "pickByBracket": {
-      "herald": 6668,
-      "guardian": 22790,
-      "crusader": 47130,
-      "archon": 81623,
-      "legend": 89262,
-      "ancient": 52194,
-      "divine": 37330
+      "herald": 5557,
+      "guardian": 19410,
+      "crusader": 39650,
+      "archon": 68346,
+      "legend": 70743,
+      "ancient": 41245,
+      "divine": 29344
     },
     "counters": [],
     "weakAgainst": [],
@@ -2034,52 +2103,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Initiator"
     ],
-    "overallWin": 0.439,
+    "overallWin": 0.445,
     "winByBracket": {
-      "herald": 0.463,
+      "herald": 0.461,
       "guardian": 0.449,
-      "crusader": 0.444,
-      "archon": 0.434,
-      "legend": 0.432,
-      "ancient": 0.442,
-      "divine": 0.432
+      "crusader": 0.443,
+      "archon": 0.443,
+      "legend": 0.444,
+      "ancient": 0.446,
+      "divine": 0.447
     },
     "pickByBracket": {
-      "herald": 6341,
-      "guardian": 16204,
-      "crusader": 26314,
-      "archon": 37111,
-      "legend": 36061,
-      "ancient": 20221,
-      "divine": 13998
+      "herald": 5571,
+      "guardian": 14311,
+      "crusader": 23147,
+      "archon": 31876,
+      "legend": 29728,
+      "ancient": 16405,
+      "divine": 11910
     },
     "counters": [
       "tidehunter",
       "phoenix",
-      "storm-spirit",
-      "queen-of-pain",
       "underlord",
-      "ring-master"
+      "queen-of-pain",
+      "storm-spirit",
+      "lion"
     ],
     "weakAgainst": [
       "hoodwink",
-      "rubick"
+      "rubick",
+      "snapfire"
     ],
-    "startItems": [
-      "Gauntlets of Strength",
-      "Iron Branch",
-      "Faerie Fire",
-      "Observer Ward",
-      "Magic Stick",
-      "Tango"
-    ],
-    "coreItems": [
-      "Ogre Axe",
-      "Blade of Alacrity",
-      "Mithril Hammer",
-      "Black King Bar",
-      "Dragon Lance"
-    ]
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "invoker",
@@ -2095,56 +2152,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Pusher"
     ],
-    "overallWin": 0.494,
+    "overallWin": 0.495,
     "winByBracket": {
-      "herald": 0.487,
-      "guardian": 0.485,
-      "crusader": 0.492,
-      "archon": 0.492,
-      "legend": 0.492,
-      "ancient": 0.498,
+      "herald": 0.491,
+      "guardian": 0.486,
+      "crusader": 0.491,
+      "archon": 0.496,
+      "legend": 0.496,
+      "ancient": 0.497,
       "divine": 0.498
     },
     "pickByBracket": {
-      "herald": 7311,
-      "guardian": 27612,
-      "crusader": 66254,
-      "archon": 135931,
-      "legend": 172294,
-      "ancient": 108403,
-      "divine": 76101
+      "herald": 6260,
+      "guardian": 23465,
+      "crusader": 56173,
+      "archon": 114738,
+      "legend": 139581,
+      "ancient": 86773,
+      "divine": 62303
     },
-    "counters": [
-      "brewmaster",
-      "chaos-knight",
-      "ring-master",
-      "marci",
-      "ursa",
-      "necrophos"
-    ],
-    "weakAgainst": [
-      "treant-protector",
-      "monkey-king",
-      "sniper",
-      "morphling",
-      "shadow-demon",
-      "undying"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Circlet",
-      "Faerie Fire",
-      "Observer Ward",
-      "Tango",
-      "Mantle of Intelligence"
-    ],
-    "coreItems": [
-      "Boots of Travel",
-      "Ogre Axe",
-      "Meteor Hammer",
-      "Mithril Hammer",
-      "Black King Bar"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "io",
@@ -2158,29 +2188,48 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.472,
+    "overallWin": 0.473,
     "winByBracket": {
-      "herald": 0.462,
-      "guardian": 0.471,
-      "crusader": 0.468,
-      "archon": 0.466,
-      "legend": 0.476,
-      "ancient": 0.472,
-      "divine": 0.48
+      "herald": 0.459,
+      "guardian": 0.473,
+      "crusader": 0.471,
+      "archon": 0.472,
+      "legend": 0.467,
+      "ancient": 0.474,
+      "divine": 0.488
     },
     "pickByBracket": {
-      "herald": 2392,
-      "guardian": 8086,
-      "crusader": 16382,
-      "archon": 27566,
-      "legend": 28871,
-      "ancient": 17547,
-      "divine": 14317
+      "herald": 2052,
+      "guardian": 7015,
+      "crusader": 14902,
+      "archon": 24512,
+      "legend": 24178,
+      "ancient": 14580,
+      "divine": 11457
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "hoodwink",
+      "windranger",
+      "phoenix"
+    ],
+    "weakAgainst": [
+      "rubick"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Gauntlets of Strength",
+      "Sage's Mask",
+      "Tango",
+      "Magic Stick",
+      "Faerie Fire"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Blade of Alacrity",
+      "Mithril Hammer",
+      "Aghanim's Scepter",
+      "Point Booster"
+    ]
   },
   {
     "id": "jakiro",
@@ -2195,40 +2244,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Disabler"
     ],
-    "overallWin": 0.495,
+    "overallWin": 0.494,
     "winByBracket": {
       "herald": 0.512,
-      "guardian": 0.516,
-      "crusader": 0.507,
+      "guardian": 0.517,
+      "crusader": 0.508,
       "archon": 0.5,
-      "legend": 0.49,
-      "ancient": 0.483,
-      "divine": 0.479
+      "legend": 0.487,
+      "ancient": 0.479,
+      "divine": 0.48
     },
     "pickByBracket": {
-      "herald": 5264,
-      "guardian": 18661,
-      "crusader": 37626,
-      "archon": 66760,
-      "legend": 72785,
-      "ancient": 39620,
-      "divine": 21943
+      "herald": 4432,
+      "guardian": 16356,
+      "crusader": 35253,
+      "archon": 62513,
+      "legend": 65327,
+      "ancient": 35326,
+      "divine": 19225
     },
     "counters": [
       "undying",
       "tinker",
-      "weaver",
-      "nature-s-prophet",
       "chaos-knight",
-      "techies"
+      "weaver",
+      "techies",
+      "nature-s-prophet"
     ],
     "weakAgainst": [
       "treant-protector",
+      "enchantress",
       "pangolier",
       "alchemist",
       "clinkz",
-      "sand-king",
-      "dawnbreaker"
+      "sand-king"
     ],
     "startItems": [
       "Iron Branch",
@@ -2258,40 +2307,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Escape"
     ],
-    "overallWin": 0.496,
+    "overallWin": 0.499,
     "winByBracket": {
-      "herald": 0.5,
-      "guardian": 0.502,
-      "crusader": 0.503,
-      "archon": 0.5,
-      "legend": 0.494,
-      "ancient": 0.491,
-      "divine": 0.484
+      "herald": 0.496,
+      "guardian": 0.501,
+      "crusader": 0.501,
+      "archon": 0.501,
+      "legend": 0.5,
+      "ancient": 0.498,
+      "divine": 0.485
     },
     "pickByBracket": {
-      "herald": 10020,
-      "guardian": 33132,
-      "crusader": 65910,
-      "archon": 113432,
-      "legend": 125522,
-      "ancient": 69966,
-      "divine": 39570
+      "herald": 8738,
+      "guardian": 28121,
+      "crusader": 57290,
+      "archon": 96071,
+      "legend": 98250,
+      "ancient": 53211,
+      "divine": 29181
     },
     "counters": [
       "zeus",
-      "pangolier",
       "phoenix",
+      "pangolier",
       "underlord",
       "shadow-shaman",
-      "warlock"
+      "ogre-magi"
     ],
     "weakAgainst": [
       "sniper",
       "snapfire",
       "puck",
-      "lifestealer",
+      "lich",
       "rubick",
-      "jakiro"
+      "lifestealer"
     ],
     "startItems": [
       "Iron Branch",
@@ -2321,29 +2370,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.475,
+    "overallWin": 0.474,
     "winByBracket": {
-      "herald": 0.442,
-      "guardian": 0.458,
-      "crusader": 0.467,
-      "archon": 0.471,
+      "herald": 0.463,
+      "guardian": 0.459,
+      "crusader": 0.464,
+      "archon": 0.465,
       "legend": 0.48,
-      "ancient": 0.497,
-      "divine": 0.486
+      "ancient": 0.491,
+      "divine": 0.499
     },
     "pickByBracket": {
-      "herald": 3081,
-      "guardian": 9881,
-      "crusader": 18865,
-      "archon": 27867,
-      "legend": 26397,
-      "ancient": 14560,
-      "divine": 10565
+      "herald": 2841,
+      "guardian": 9059,
+      "crusader": 17656,
+      "archon": 25470,
+      "legend": 22860,
+      "ancient": 12479,
+      "divine": 8967
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "spirit-breaker",
+      "lina",
+      "queen-of-pain",
+      "warlock",
+      "ring-master",
+      "phoenix"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "monkey-king",
+      "bane",
+      "batrider",
+      "earth-spirit",
+      "slardar"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Tango",
+      "Faerie Fire",
+      "Observer Ward",
+      "Blood Grenade"
+    ],
+    "coreItems": [
+      "Boots of Travel",
+      "Point Booster",
+      "Vitality Booster",
+      "Staff of Wizardry",
+      "Soul Booster"
+    ]
   },
   {
     "id": "kez",
@@ -2357,40 +2433,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Disabler"
     ],
-    "overallWin": 0.454,
+    "overallWin": 0.449,
     "winByBracket": {
-      "herald": 0.464,
-      "guardian": 0.463,
-      "crusader": 0.454,
-      "archon": 0.459,
-      "legend": 0.452,
-      "ancient": 0.447,
-      "divine": 0.455
+      "herald": 0.473,
+      "guardian": 0.459,
+      "crusader": 0.459,
+      "archon": 0.45,
+      "legend": 0.443,
+      "ancient": 0.448,
+      "divine": 0.448
     },
     "pickByBracket": {
-      "herald": 2901,
-      "guardian": 9524,
-      "crusader": 20355,
-      "archon": 37578,
-      "legend": 46594,
-      "ancient": 31403,
-      "divine": 28414
+      "herald": 2611,
+      "guardian": 8881,
+      "crusader": 19048,
+      "archon": 35169,
+      "legend": 41575,
+      "ancient": 27982,
+      "divine": 26153
     },
     "counters": [
+      "sand-king",
       "underlord",
       "lich",
       "disruptor",
-      "templar-assassin",
       "dawnbreaker",
       "lifestealer"
     ],
     "weakAgainst": [
-      "keeper-of-the-light",
       "treant-protector",
+      "keeper-of-the-light",
       "witch-doctor",
       "windranger",
-      "tidehunter",
-      "drow-ranger"
+      "drow-ranger",
+      "nyx-assassin"
     ],
     "startItems": [
       "Iron Branch",
@@ -2398,14 +2474,14 @@ export const HERO_DATA: readonly HeroData[] = [
       "Faerie Fire",
       "Tango",
       "Magic Stick",
-      "Quelling Blade"
+      "Slippers of Agility"
     ],
     "coreItems": [
       "Mithril Hammer",
-      "Desolator",
       "Ogre Axe",
-      "Mage Slayer",
-      "Blade of Alacrity"
+      "Desolator",
+      "Blade of Alacrity",
+      "Staff of Wizardry"
     ]
   },
   {
@@ -2423,40 +2499,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Nuker"
     ],
-    "overallWin": 0.506,
+    "overallWin": 0.511,
     "winByBracket": {
-      "herald": 0.496,
-      "guardian": 0.483,
-      "crusader": 0.492,
-      "archon": 0.501,
-      "legend": 0.514,
-      "ancient": 0.513,
-      "divine": 0.513
+      "herald": 0.498,
+      "guardian": 0.499,
+      "crusader": 0.496,
+      "archon": 0.506,
+      "legend": 0.516,
+      "ancient": 0.52,
+      "divine": 0.516
     },
     "pickByBracket": {
-      "herald": 3233,
-      "guardian": 10771,
-      "crusader": 22317,
-      "archon": 41332,
-      "legend": 51653,
-      "ancient": 33547,
-      "divine": 23209
+      "herald": 2974,
+      "guardian": 9847,
+      "crusader": 21400,
+      "archon": 39805,
+      "legend": 47605,
+      "ancient": 31290,
+      "divine": 23141
     },
     "counters": [
       "snapfire",
       "skywrath-mage",
       "warlock",
+      "tiny",
       "disruptor",
-      "pudge",
-      "tiny"
+      "pudge"
     ],
     "weakAgainst": [
       "shadow-demon",
       "shadow-shaman",
       "templar-assassin",
-      "storm-spirit",
       "rubick",
-      "invoker"
+      "invoker",
+      "storm-spirit"
     ],
     "startItems": [
       "Iron Branch",
@@ -2471,7 +2547,7 @@ export const HERO_DATA: readonly HeroData[] = [
       "Mithril Hammer",
       "Blade of Alacrity",
       "Point Booster",
-      "Black King Bar"
+      "Staff of Wizardry"
     ]
   },
   {
@@ -2486,40 +2562,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Support"
     ],
-    "overallWin": 0.484,
+    "overallWin": 0.482,
     "winByBracket": {
-      "herald": 0.453,
-      "guardian": 0.472,
-      "crusader": 0.463,
-      "archon": 0.475,
-      "legend": 0.486,
-      "ancient": 0.5,
-      "divine": 0.491
+      "herald": 0.476,
+      "guardian": 0.475,
+      "crusader": 0.473,
+      "archon": 0.467,
+      "legend": 0.487,
+      "ancient": 0.486,
+      "divine": 0.492
     },
     "pickByBracket": {
-      "herald": 916,
-      "guardian": 3047,
-      "crusader": 6604,
-      "archon": 11978,
-      "legend": 15650,
-      "ancient": 12104,
-      "divine": 10955
+      "herald": 841,
+      "guardian": 2877,
+      "crusader": 6254,
+      "archon": 11710,
+      "legend": 14905,
+      "ancient": 11429,
+      "divine": 11615
     },
     "counters": [
+      "sand-king",
       "silencer",
       "queen-of-pain",
       "pangolier",
       "pudge",
-      "timbersaw",
-      "primal-beast"
+      "timbersaw"
     ],
     "weakAgainst": [
       "mirana",
       "treant-protector",
-      "shadow-demon",
       "sniper",
-      "invoker",
-      "clinkz"
+      "shadow-demon",
+      "clinkz",
+      "invoker"
     ],
     "startItems": [
       "Gauntlets of Strength",
@@ -2530,8 +2606,8 @@ export const HERO_DATA: readonly HeroData[] = [
       "Circlet"
     ],
     "coreItems": [
-      "Ogre Axe",
       "Staff of Wizardry",
+      "Ogre Axe",
       "Kaya",
       "Aghanim's Shard",
       "Sange"
@@ -2555,25 +2631,45 @@ export const HERO_DATA: readonly HeroData[] = [
     "winByBracket": {
       "herald": 0.522,
       "guardian": 0.521,
-      "crusader": 0.526,
-      "archon": 0.521,
+      "crusader": 0.521,
+      "archon": 0.523,
       "legend": 0.517,
-      "ancient": 0.51,
-      "divine": 0.502
+      "ancient": 0.508,
+      "divine": 0.495
     },
     "pickByBracket": {
-      "herald": 8424,
-      "guardian": 31010,
-      "crusader": 68906,
-      "archon": 123242,
-      "legend": 130096,
-      "ancient": 66656,
-      "divine": 36131
+      "herald": 7101,
+      "guardian": 27139,
+      "crusader": 60224,
+      "archon": 107178,
+      "legend": 108451,
+      "ancient": 54553,
+      "divine": 29732
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "ogre-magi",
+      "disruptor",
+      "windranger",
+      "pudge"
+    ],
+    "weakAgainst": [
+      "shadow-fiend"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Gauntlets of Strength",
+      "Tango",
+      "Quelling Blade",
+      "Circlet",
+      "Magic Stick"
+    ],
+    "coreItems": [
+      "Blink Dagger",
+      "Blade Mail",
+      "Ogre Axe",
+      "Broadsword",
+      "Mithril Hammer"
+    ]
   },
   {
     "id": "leshrac",
@@ -2589,40 +2685,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Disabler"
     ],
-    "overallWin": 0.486,
+    "overallWin": 0.48,
     "winByBracket": {
-      "herald": 0.465,
-      "guardian": 0.482,
-      "crusader": 0.483,
-      "archon": 0.481,
-      "legend": 0.481,
-      "ancient": 0.496,
-      "divine": 0.5
+      "herald": 0.466,
+      "guardian": 0.478,
+      "crusader": 0.472,
+      "archon": 0.476,
+      "legend": 0.475,
+      "ancient": 0.481,
+      "divine": 0.506
     },
     "pickByBracket": {
-      "herald": 1430,
-      "guardian": 4446,
-      "crusader": 8702,
-      "archon": 14407,
-      "legend": 15914,
-      "ancient": 10459,
-      "divine": 9909
+      "herald": 1252,
+      "guardian": 3916,
+      "crusader": 7602,
+      "archon": 12151,
+      "legend": 12169,
+      "ancient": 8125,
+      "divine": 7351
     },
     "counters": [
       "slark",
+      "storm-spirit",
       "ember-spirit",
       "mars",
       "underlord",
-      "muerta",
-      "storm-spirit"
+      "muerta"
     ],
     "weakAgainst": [
       "tiny",
-      "shadow-demon",
-      "invoker",
-      "disruptor",
       "snapfire",
-      "shadow-fiend"
+      "invoker",
+      "shadow-demon",
+      "jakiro",
+      "disruptor"
     ],
     "startItems": [
       "Iron Branch",
@@ -2651,56 +2747,43 @@ export const HERO_DATA: readonly HeroData[] = [
       "Support",
       "Nuker"
     ],
-    "overallWin": 0.53,
+    "overallWin": 0.529,
     "winByBracket": {
-      "herald": 0.515,
-      "guardian": 0.528,
-      "crusader": 0.536,
-      "archon": 0.531,
-      "legend": 0.534,
-      "ancient": 0.527,
-      "divine": 0.522
+      "herald": 0.522,
+      "guardian": 0.527,
+      "crusader": 0.533,
+      "archon": 0.535,
+      "legend": 0.529,
+      "ancient": 0.529,
+      "divine": 0.519
     },
     "pickByBracket": {
-      "herald": 6173,
-      "guardian": 21593,
-      "crusader": 45508,
-      "archon": 83037,
-      "legend": 104626,
-      "ancient": 67425,
-      "divine": 46827
+      "herald": 5211,
+      "guardian": 19060,
+      "crusader": 39522,
+      "archon": 72523,
+      "legend": 86705,
+      "ancient": 56313,
+      "divine": 40280
     },
     "counters": [
       "ursa",
       "ring-master",
-      "necrophos",
       "beastmaster",
-      "skywrath-mage",
-      "razor"
+      "necrophos",
+      "lifestealer",
+      "puck"
     ],
     "weakAgainst": [
       "treant-protector",
-      "kez",
-      "keeper-of-the-light",
-      "sniper",
       "vengeful-spirit",
+      "kez",
+      "sniper",
+      "keeper-of-the-light",
       "phoenix"
     ],
-    "startItems": [
-      "Iron Branch",
-      "Tango",
-      "Blood Grenade",
-      "Enchanted Mango",
-      "Sentry Ward",
-      "Smoke of Deceit"
-    ],
-    "coreItems": [
-      "Aghanim's Shard",
-      "Blink Dagger",
-      "Glimmer Cape",
-      "Staff of Wizardry",
-      "Ghost Scepter"
-    ]
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "lifestealer",
@@ -2715,40 +2798,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Disabler"
     ],
-    "overallWin": 0.501,
+    "overallWin": 0.502,
     "winByBracket": {
-      "herald": 0.503,
-      "guardian": 0.499,
-      "crusader": 0.5,
-      "archon": 0.5,
-      "legend": 0.502,
-      "ancient": 0.504,
-      "divine": 0.496
+      "herald": 0.489,
+      "guardian": 0.49,
+      "crusader": 0.498,
+      "archon": 0.502,
+      "legend": 0.505,
+      "ancient": 0.506,
+      "divine": 0.501
     },
     "pickByBracket": {
-      "herald": 5133,
-      "guardian": 19199,
-      "crusader": 44118,
-      "archon": 83355,
-      "legend": 98720,
-      "ancient": 57783,
-      "divine": 35561
+      "herald": 4470,
+      "guardian": 16789,
+      "crusader": 39304,
+      "archon": 74017,
+      "legend": 82606,
+      "ancient": 48478,
+      "divine": 30416
     },
     "counters": [
       "muerta",
       "dawnbreaker",
       "dragon-knight",
       "zeus",
-      "luna",
-      "warlock"
+      "warlock",
+      "luna"
     ],
     "weakAgainst": [
       "doom",
       "slardar",
-      "beastmaster",
       "alchemist",
       "phoenix",
-      "kez"
+      "beastmaster",
+      "windranger"
     ],
     "startItems": [
       "Gauntlets of Strength",
@@ -2759,8 +2842,8 @@ export const HERO_DATA: readonly HeroData[] = [
       "Tango"
     ],
     "coreItems": [
-      "Sacred Relic",
       "Talisman of Evasion",
+      "Sacred Relic",
       "Radiance",
       "Blade of Alacrity",
       "Yasha"
@@ -2779,38 +2862,38 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.445,
+    "overallWin": 0.446,
     "winByBracket": {
-      "herald": 0.438,
-      "guardian": 0.437,
-      "crusader": 0.44,
-      "archon": 0.447,
-      "legend": 0.446,
-      "ancient": 0.451,
-      "divine": 0.447
+      "herald": 0.441,
+      "guardian": 0.444,
+      "crusader": 0.443,
+      "archon": 0.448,
+      "legend": 0.447,
+      "ancient": 0.447,
+      "divine": 0.449
     },
     "pickByBracket": {
-      "herald": 9669,
-      "guardian": 28177,
-      "crusader": 49897,
-      "archon": 78197,
-      "legend": 76212,
-      "ancient": 37415,
-      "divine": 18253
+      "herald": 8277,
+      "guardian": 23884,
+      "crusader": 42829,
+      "archon": 65939,
+      "legend": 61382,
+      "ancient": 29521,
+      "divine": 13976
     },
     "counters": [
       "warlock",
-      "phoenix",
-      "underlord",
       "luna",
+      "phoenix",
       "spirit-breaker",
+      "underlord",
       "storm-spirit"
     ],
     "weakAgainst": [
       "keeper-of-the-light",
       "dawnbreaker",
-      "silencer",
       "pudge",
+      "silencer",
       "earth-spirit",
       "pangolier"
     ],
@@ -2843,43 +2926,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Initiator"
     ],
-    "overallWin": 0.489,
+    "overallWin": 0.491,
     "winByBracket": {
-      "herald": 0.49,
-      "guardian": 0.493,
-      "crusader": 0.489,
-      "archon": 0.49,
-      "legend": 0.488,
-      "ancient": 0.49,
-      "divine": 0.487
+      "herald": 0.496,
+      "guardian": 0.495,
+      "crusader": 0.492,
+      "archon": 0.491,
+      "legend": 0.49,
+      "ancient": 0.489,
+      "divine": 0.491
     },
     "pickByBracket": {
-      "herald": 13802,
-      "guardian": 51226,
-      "crusader": 110802,
-      "archon": 200512,
-      "legend": 223945,
-      "ancient": 124337,
-      "divine": 72879
+      "herald": 11826,
+      "guardian": 43566,
+      "crusader": 94948,
+      "archon": 170121,
+      "legend": 183272,
+      "ancient": 101528,
+      "divine": 61017
     },
     "counters": [
       "sven",
       "morphling",
       "grimstroke",
-      "anti-mage",
       "faceless-void",
+      "bristleback",
       "death-prophet"
     ],
     "weakAgainst": [
-      "abaddon",
       "treant-protector",
       "pangolier",
       "undying",
+      "sand-king",
       "earth-spirit",
       "wraith-king"
     ],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Faerie Fire",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Blink Dagger",
+      "Staff of Wizardry",
+      "Ogre Axe",
+      "Ghost Scepter",
+      "Glimmer Cape"
+    ]
   },
   {
     "id": "lone-druid",
@@ -2893,51 +2989,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Durable"
     ],
-    "overallWin": 0.465,
+    "overallWin": 0.475,
     "winByBracket": {
-      "herald": 0.438,
-      "guardian": 0.473,
-      "crusader": 0.465,
-      "archon": 0.458,
-      "legend": 0.466,
-      "ancient": 0.462,
-      "divine": 0.479
+      "herald": 0.454,
+      "guardian": 0.471,
+      "crusader": 0.456,
+      "archon": 0.464,
+      "legend": 0.486,
+      "ancient": 0.479,
+      "divine": 0.505
     },
     "pickByBracket": {
-      "herald": 966,
-      "guardian": 3243,
-      "crusader": 6700,
-      "archon": 11250,
-      "legend": 11555,
-      "ancient": 6959,
-      "divine": 6076
+      "herald": 877,
+      "guardian": 2621,
+      "crusader": 5598,
+      "archon": 9410,
+      "legend": 9178,
+      "ancient": 5618,
+      "divine": 4508
     },
-    "counters": [
-      "underlord",
-      "pangolier",
-      "windranger",
-      "shadow-fiend",
-      "dawnbreaker",
-      "rubick"
-    ],
-    "weakAgainst": [
-      "keeper-of-the-light"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Faerie Fire",
-      "Orb of Blight",
-      "Quelling Blade",
-      "Tango",
-      "Slippers of Agility"
-    ],
-    "coreItems": [
-      "Blade of Alacrity",
-      "Ogre Axe",
-      "Hyperstone",
-      "Mjollnir",
-      "Staff of Wizardry"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "luna",
@@ -2951,29 +3025,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Pusher"
     ],
-    "overallWin": 0.49,
+    "overallWin": 0.489,
     "winByBracket": {
-      "herald": 0.506,
-      "guardian": 0.504,
-      "crusader": 0.495,
-      "archon": 0.492,
-      "legend": 0.486,
+      "herald": 0.5,
+      "guardian": 0.495,
+      "crusader": 0.499,
+      "archon": 0.489,
+      "legend": 0.485,
       "ancient": 0.486,
-      "divine": 0.483
+      "divine": 0.487
     },
     "pickByBracket": {
-      "herald": 7520,
-      "guardian": 26528,
-      "crusader": 54685,
-      "archon": 94491,
-      "legend": 106223,
-      "ancient": 62551,
-      "divine": 43696
+      "herald": 6598,
+      "guardian": 22469,
+      "crusader": 47926,
+      "archon": 81698,
+      "legend": 87318,
+      "ancient": 51801,
+      "divine": 37153
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "silencer",
+      "chaos-knight",
+      "alchemist",
+      "void-spirit",
+      "ogre-magi",
+      "mars"
+    ],
+    "weakAgainst": [
+      "gyrocopter",
+      "clockwerk",
+      "largo",
+      "techies",
+      "snapfire",
+      "keeper-of-the-light"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Faerie Fire",
+      "Tango",
+      "Quelling Blade",
+      "Magic Stick"
+    ],
+    "coreItems": [
+      "Blade of Alacrity",
+      "Yasha",
+      "Diadem",
+      "Manta Style",
+      "Ogre Axe"
+    ]
   },
   {
     "id": "lycan",
@@ -2988,34 +3089,27 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Escape"
     ],
-    "overallWin": 0.513,
+    "overallWin": 0.518,
     "winByBracket": {
-      "herald": 0.533,
-      "guardian": 0.511,
-      "crusader": 0.507,
-      "archon": 0.508,
-      "legend": 0.515,
-      "ancient": 0.513,
-      "divine": 0.519
+      "herald": 0.537,
+      "guardian": 0.507,
+      "crusader": 0.51,
+      "archon": 0.518,
+      "legend": 0.514,
+      "ancient": 0.526,
+      "divine": 0.528
     },
     "pickByBracket": {
-      "herald": 3231,
-      "guardian": 12700,
-      "crusader": 30128,
-      "archon": 57876,
-      "legend": 68261,
-      "ancient": 43438,
-      "divine": 36404
+      "herald": 2201,
+      "guardian": 8413,
+      "crusader": 19443,
+      "archon": 34545,
+      "legend": 37531,
+      "ancient": 23882,
+      "divine": 21588
     },
-    "counters": [
-      "rubick",
-      "clockwerk",
-      "ember-spirit",
-      "hoodwink"
-    ],
-    "weakAgainst": [
-      "pangolier"
-    ],
+    "counters": [],
+    "weakAgainst": [],
     "startItems": [],
     "coreItems": []
   },
@@ -3032,29 +3126,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Escape"
     ],
-    "overallWin": 0.511,
+    "overallWin": 0.505,
     "winByBracket": {
-      "herald": 0.509,
-      "guardian": 0.494,
-      "crusader": 0.496,
-      "archon": 0.505,
-      "legend": 0.511,
-      "ancient": 0.521,
-      "divine": 0.518
+      "herald": 0.502,
+      "guardian": 0.483,
+      "crusader": 0.499,
+      "archon": 0.501,
+      "legend": 0.507,
+      "ancient": 0.511,
+      "divine": 0.509
     },
     "pickByBracket": {
-      "herald": 2934,
-      "guardian": 12679,
-      "crusader": 36904,
-      "archon": 90261,
-      "legend": 133020,
-      "ancient": 91147,
-      "divine": 66175
+      "herald": 2630,
+      "guardian": 11887,
+      "crusader": 34482,
+      "archon": 82614,
+      "legend": 116140,
+      "ancient": 80281,
+      "divine": 59738
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "pudge",
+      "hoodwink",
+      "phoenix",
+      "tiny",
+      "queen-of-pain",
+      "pangolier"
+    ],
+    "weakAgainst": [
+      "dragon-knight",
+      "tusk",
+      "lion",
+      "shadow-fiend",
+      "rubick",
+      "mars"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Tango",
+      "Magic Stick",
+      "Faerie Fire",
+      "Observer Ward"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Blink Dagger",
+      "Mithril Hammer",
+      "Black King Bar",
+      "Blade of Alacrity"
+    ]
   },
   {
     "id": "marci",
@@ -3070,40 +3191,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Escape"
     ],
-    "overallWin": 0.511,
+    "overallWin": 0.514,
     "winByBracket": {
-      "herald": 0.487,
-      "guardian": 0.497,
-      "crusader": 0.504,
-      "archon": 0.511,
-      "legend": 0.516,
-      "ancient": 0.518,
-      "divine": 0.519
+      "herald": 0.485,
+      "guardian": 0.501,
+      "crusader": 0.505,
+      "archon": 0.513,
+      "legend": 0.514,
+      "ancient": 0.525,
+      "divine": 0.533
     },
     "pickByBracket": {
-      "herald": 4252,
-      "guardian": 12816,
-      "crusader": 23224,
-      "archon": 36385,
-      "legend": 37808,
-      "ancient": 23462,
-      "divine": 18230
+      "herald": 3982,
+      "guardian": 11507,
+      "crusader": 21079,
+      "archon": 32450,
+      "legend": 33245,
+      "ancient": 19903,
+      "divine": 16256
     },
     "counters": [
       "slardar",
       "snapfire",
-      "dragon-knight",
       "templar-assassin",
+      "dragon-knight",
       "spirit-breaker",
-      "skywrath-mage"
+      "warlock"
     ],
     "weakAgainst": [
       "phoenix",
       "tusk",
+      "shadow-demon",
       "puck",
       "razor",
-      "invoker",
-      "shadow-demon"
+      "ogre-magi"
     ],
     "startItems": [
       "Iron Branch",
@@ -3136,22 +3257,22 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.49,
     "winByBracket": {
-      "herald": 0.496,
-      "guardian": 0.482,
-      "crusader": 0.49,
-      "archon": 0.49,
-      "legend": 0.493,
-      "ancient": 0.491,
-      "divine": 0.487
+      "herald": 0.472,
+      "guardian": 0.483,
+      "crusader": 0.481,
+      "archon": 0.495,
+      "legend": 0.495,
+      "ancient": 0.492,
+      "divine": 0.483
     },
     "pickByBracket": {
-      "herald": 1842,
-      "guardian": 6611,
-      "crusader": 15081,
-      "archon": 32035,
-      "legend": 45123,
-      "ancient": 34401,
-      "divine": 27517
+      "herald": 1744,
+      "guardian": 5796,
+      "crusader": 13528,
+      "archon": 29464,
+      "legend": 40439,
+      "ancient": 30663,
+      "divine": 25366
     },
     "counters": [],
     "weakAgainst": [],
@@ -3170,29 +3291,49 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Durable"
     ],
-    "overallWin": 0.51,
+    "overallWin": 0.509,
     "winByBracket": {
-      "herald": 0.507,
-      "guardian": 0.52,
-      "crusader": 0.517,
+      "herald": 0.516,
+      "guardian": 0.524,
+      "crusader": 0.518,
       "archon": 0.508,
-      "legend": 0.516,
-      "ancient": 0.497,
-      "divine": 0.492
+      "legend": 0.51,
+      "ancient": 0.499,
+      "divine": 0.48
     },
     "pickByBracket": {
-      "herald": 2127,
-      "guardian": 7399,
-      "crusader": 14735,
-      "archon": 25861,
-      "legend": 27211,
-      "ancient": 12887,
-      "divine": 7153
+      "herald": 1964,
+      "guardian": 6600,
+      "crusader": 13654,
+      "archon": 22577,
+      "legend": 21745,
+      "ancient": 10266,
+      "divine": 5305
     },
     "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "weakAgainst": [
+      "shadow-fiend",
+      "rubick",
+      "doom",
+      "snapfire",
+      "disruptor",
+      "windranger"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Magic Stick",
+      "Circlet",
+      "Enchanted Mango",
+      "Magic Wand",
+      "Quelling Blade"
+    ],
+    "coreItems": [
+      "Manta Style",
+      "Diadem",
+      "Yasha",
+      "Claymore",
+      "Eaglesong"
+    ]
   },
   {
     "id": "meepo",
@@ -3209,29 +3350,42 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Pusher"
     ],
-    "overallWin": 0.546,
+    "overallWin": 0.549,
     "winByBracket": {
       "herald": 0.546,
-      "guardian": 0.539,
-      "crusader": 0.541,
-      "archon": 0.543,
-      "legend": 0.549,
-      "ancient": 0.549,
-      "divine": 0.555
+      "guardian": 0.54,
+      "crusader": 0.542,
+      "archon": 0.549,
+      "legend": 0.557,
+      "ancient": 0.551,
+      "divine": 0.544
     },
     "pickByBracket": {
-      "herald": 2362,
-      "guardian": 7420,
-      "crusader": 13431,
-      "archon": 20152,
-      "legend": 21379,
-      "ancient": 12489,
-      "divine": 9657
+      "herald": 1998,
+      "guardian": 6286,
+      "crusader": 11483,
+      "archon": 16101,
+      "legend": 15607,
+      "ancient": 9136,
+      "divine": 7096
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Slippers of Agility",
+      "Tango",
+      "Quelling Blade",
+      "Observer Ward"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Blade of Alacrity",
+      "Sange and Yasha",
+      "Sange",
+      "Staff of Wizardry"
+    ]
   },
   {
     "id": "mirana",
@@ -3247,24 +3401,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.503,
+    "overallWin": 0.502,
     "winByBracket": {
-      "herald": 0.512,
-      "guardian": 0.508,
-      "crusader": 0.504,
-      "archon": 0.508,
+      "herald": 0.51,
+      "guardian": 0.51,
+      "crusader": 0.508,
+      "archon": 0.504,
       "legend": 0.501,
-      "ancient": 0.5,
-      "divine": 0.495
+      "ancient": 0.497,
+      "divine": 0.492
     },
     "pickByBracket": {
-      "herald": 4063,
-      "guardian": 15224,
-      "crusader": 35004,
-      "archon": 66795,
-      "legend": 77047,
-      "ancient": 43910,
-      "divine": 29688
+      "herald": 3712,
+      "guardian": 14352,
+      "crusader": 33522,
+      "archon": 64397,
+      "legend": 70722,
+      "ancient": 39114,
+      "divine": 25866
     },
     "counters": [
       "storm-spirit",
@@ -3277,10 +3431,10 @@ export const HERO_DATA: readonly HeroData[] = [
     "weakAgainst": [
       "keeper-of-the-light",
       "timbersaw",
-      "tidehunter",
       "ember-spirit",
-      "slark",
-      "beastmaster"
+      "tidehunter",
+      "beastmaster",
+      "slark"
     ],
     "startItems": [
       "Iron Branch",
@@ -3311,24 +3465,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Initiator"
     ],
-    "overallWin": 0.512,
+    "overallWin": 0.509,
     "winByBracket": {
-      "herald": 0.496,
-      "guardian": 0.498,
-      "crusader": 0.497,
+      "herald": 0.503,
+      "guardian": 0.497,
+      "crusader": 0.499,
       "archon": 0.504,
-      "legend": 0.514,
-      "ancient": 0.519,
-      "divine": 0.526
+      "legend": 0.511,
+      "ancient": 0.514,
+      "divine": 0.521
     },
     "pickByBracket": {
-      "herald": 6668,
-      "guardian": 23487,
-      "crusader": 52260,
-      "archon": 99849,
-      "legend": 130863,
-      "ancient": 90128,
-      "divine": 74097
+      "herald": 7964,
+      "guardian": 27346,
+      "crusader": 62630,
+      "archon": 118133,
+      "legend": 143687,
+      "ancient": 93575,
+      "divine": 74627
     },
     "counters": [],
     "weakAgainst": [],
@@ -3349,24 +3503,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.468,
+    "overallWin": 0.474,
     "winByBracket": {
-      "herald": 0.496,
-      "guardian": 0.479,
-      "crusader": 0.472,
-      "archon": 0.468,
-      "legend": 0.467,
-      "ancient": 0.464,
-      "divine": 0.466
+      "herald": 0.473,
+      "guardian": 0.482,
+      "crusader": 0.474,
+      "archon": 0.474,
+      "legend": 0.472,
+      "ancient": 0.475,
+      "divine": 0.477
     },
     "pickByBracket": {
-      "herald": 2558,
-      "guardian": 8638,
-      "crusader": 19513,
-      "archon": 36583,
-      "legend": 42653,
-      "ancient": 26386,
-      "divine": 19931
+      "herald": 2182,
+      "guardian": 7517,
+      "crusader": 16846,
+      "archon": 30702,
+      "legend": 33620,
+      "ancient": 21210,
+      "divine": 16800
     },
     "counters": [
       "weaver",
@@ -3377,12 +3531,12 @@ export const HERO_DATA: readonly HeroData[] = [
       "rubick"
     ],
     "weakAgainst": [
-      "sniper",
       "pudge",
       "treant-protector",
-      "lion",
       "ursa",
-      "spirit-breaker"
+      "lion",
+      "spirit-breaker",
+      "snapfire"
     ],
     "startItems": [
       "Iron Branch",
@@ -3414,38 +3568,38 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.508,
     "winByBracket": {
-      "herald": 0.501,
-      "guardian": 0.512,
-      "crusader": 0.51,
-      "archon": 0.511,
+      "herald": 0.495,
+      "guardian": 0.511,
+      "crusader": 0.508,
+      "archon": 0.509,
       "legend": 0.51,
       "ancient": 0.506,
-      "divine": 0.499
+      "divine": 0.501
     },
     "pickByBracket": {
-      "herald": 2914,
-      "guardian": 8185,
-      "crusader": 14999,
-      "archon": 23640,
-      "legend": 26044,
-      "ancient": 15336,
-      "divine": 10834
+      "herald": 2527,
+      "guardian": 7467,
+      "crusader": 14591,
+      "archon": 22903,
+      "legend": 24150,
+      "ancient": 14109,
+      "divine": 10342
     },
     "counters": [
       "bristleback",
-      "tusk",
-      "techies",
       "dark-willow",
+      "techies",
+      "tusk",
       "lich",
       "morphling"
     ],
     "weakAgainst": [
       "lifestealer",
       "treant-protector",
-      "shadow-demon",
       "ursa",
+      "shadow-demon",
       "doom",
-      "dawnbreaker"
+      "primal-beast"
     ],
     "startItems": [
       "Faerie Fire",
@@ -3478,29 +3632,42 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Escape"
     ],
-    "overallWin": 0.477,
+    "overallWin": 0.494,
     "winByBracket": {
-      "herald": 0.511,
-      "guardian": 0.487,
-      "crusader": 0.475,
-      "archon": 0.471,
-      "legend": 0.468,
-      "ancient": 0.482,
-      "divine": 0.493
+      "herald": 0.512,
+      "guardian": 0.505,
+      "crusader": 0.498,
+      "archon": 0.49,
+      "legend": 0.487,
+      "ancient": 0.485,
+      "divine": 0.5
     },
     "pickByBracket": {
-      "herald": 2444,
-      "guardian": 7142,
-      "crusader": 11794,
-      "archon": 16003,
-      "legend": 13317,
-      "ancient": 6830,
-      "divine": 4725
+      "herald": 1761,
+      "guardian": 5314,
+      "crusader": 9250,
+      "archon": 11437,
+      "legend": 9337,
+      "ancient": 4690,
+      "divine": 3441
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Slippers of Agility",
+      "Tango",
+      "Quelling Blade",
+      "Magic Stick"
+    ],
+    "coreItems": [
+      "Claymore",
+      "Manta Style",
+      "Diadem",
+      "Blitz Knuckles",
+      "Oblivion Staff"
+    ]
   },
   {
     "id": "nature-s-prophet",
@@ -3515,31 +3682,31 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.414,
+    "overallWin": 0.417,
     "winByBracket": {
-      "herald": 0.46,
-      "guardian": 0.433,
-      "crusader": 0.419,
-      "archon": 0.405,
-      "legend": 0.405,
-      "ancient": 0.414,
+      "herald": 0.464,
+      "guardian": 0.443,
+      "crusader": 0.422,
+      "archon": 0.406,
+      "legend": 0.409,
+      "ancient": 0.415,
       "divine": 0.43
     },
     "pickByBracket": {
-      "herald": 6533,
-      "guardian": 21811,
-      "crusader": 41755,
-      "archon": 64997,
-      "legend": 62033,
-      "ancient": 31626,
-      "divine": 20269
+      "herald": 5833,
+      "guardian": 18983,
+      "crusader": 37632,
+      "archon": 58224,
+      "legend": 52705,
+      "ancient": 26260,
+      "divine": 16320
     },
     "counters": [
       "pangolier",
-      "clockwerk",
       "queen-of-pain",
+      "clockwerk",
       "undying",
-      "slardar",
+      "dark-willow",
       "crystal-maiden"
     ],
     "weakAgainst": [
@@ -3548,7 +3715,7 @@ export const HERO_DATA: readonly HeroData[] = [
       "pudge",
       "kez",
       "ember-spirit",
-      "shadow-shaman"
+      "snapfire"
     ],
     "startItems": [
       "Iron Branch",
@@ -3579,29 +3746,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Disabler"
     ],
-    "overallWin": 0.473,
+    "overallWin": 0.475,
     "winByBracket": {
-      "herald": 0.501,
-      "guardian": 0.492,
-      "crusader": 0.482,
-      "archon": 0.475,
-      "legend": 0.467,
-      "ancient": 0.462,
-      "divine": 0.457
+      "herald": 0.502,
+      "guardian": 0.493,
+      "crusader": 0.484,
+      "archon": 0.478,
+      "legend": 0.469,
+      "ancient": 0.463,
+      "divine": 0.459
     },
     "pickByBracket": {
-      "herald": 7995,
-      "guardian": 28653,
-      "crusader": 57534,
-      "archon": 97254,
-      "legend": 103297,
-      "ancient": 53704,
-      "divine": 30843
+      "herald": 6778,
+      "guardian": 23299,
+      "crusader": 48910,
+      "archon": 82968,
+      "legend": 84099,
+      "ancient": 43723,
+      "divine": 24730
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "underlord",
+      "disruptor",
+      "bristleback",
+      "timbersaw",
+      "axe",
+      "mars"
+    ],
+    "weakAgainst": [
+      "keeper-of-the-light",
+      "invoker",
+      "kez",
+      "centaur-warrunner",
+      "jakiro",
+      "muerta"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Faerie Fire",
+      "Circlet",
+      "Tango",
+      "Magic Stick",
+      "Magic Wand"
+    ],
+    "coreItems": [
+      "Radiance",
+      "Talisman of Evasion",
+      "Aghanim's Shard",
+      "Sacred Relic",
+      "Boots of Travel"
+    ]
   },
   {
     "id": "night-stalker",
@@ -3617,54 +3811,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.51,
+    "overallWin": 0.516,
     "winByBracket": {
-      "herald": 0.478,
-      "guardian": 0.487,
-      "crusader": 0.495,
-      "archon": 0.506,
-      "legend": 0.518,
-      "ancient": 0.518,
-      "divine": 0.515
+      "herald": 0.499,
+      "guardian": 0.489,
+      "crusader": 0.497,
+      "archon": 0.515,
+      "legend": 0.52,
+      "ancient": 0.523,
+      "divine": 0.523
     },
     "pickByBracket": {
-      "herald": 2761,
-      "guardian": 10656,
-      "crusader": 24446,
-      "archon": 48890,
-      "legend": 63991,
-      "ancient": 41267,
-      "divine": 31215
+      "herald": 2434,
+      "guardian": 9207,
+      "crusader": 21767,
+      "archon": 42426,
+      "legend": 53920,
+      "ancient": 34464,
+      "divine": 25942
     },
     "counters": [
       "puck",
       "snapfire",
-      "axe",
-      "luna"
+      "axe"
     ],
     "weakAgainst": [
       "shadow-fiend",
       "disruptor",
       "hoodwink",
       "rubick",
-      "windranger",
+      "tiny",
       "tidehunter"
     ],
-    "startItems": [
-      "Gauntlets of Strength",
-      "Iron Branch",
-      "Tango",
-      "Circlet",
-      "Magic Stick",
-      "Quelling Blade"
-    ],
-    "coreItems": [
-      "Blink Dagger",
-      "Ogre Axe",
-      "Mithril Hammer",
-      "Aghanim's Shard",
-      "Drum of Endurance"
-    ]
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "nyx-assassin",
@@ -3679,29 +3859,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Escape"
     ],
-    "overallWin": 0.523,
+    "overallWin": 0.524,
     "winByBracket": {
-      "herald": 0.528,
-      "guardian": 0.517,
-      "crusader": 0.52,
-      "archon": 0.518,
-      "legend": 0.522,
-      "ancient": 0.523,
-      "divine": 0.534
+      "herald": 0.524,
+      "guardian": 0.51,
+      "crusader": 0.515,
+      "archon": 0.521,
+      "legend": 0.526,
+      "ancient": 0.529,
+      "divine": 0.533
     },
     "pickByBracket": {
-      "herald": 3906,
-      "guardian": 15112,
-      "crusader": 34982,
-      "archon": 67077,
-      "legend": 86745,
-      "ancient": 57416,
-      "divine": 45505
+      "herald": 3399,
+      "guardian": 13051,
+      "crusader": 29141,
+      "archon": 54656,
+      "legend": 66164,
+      "ancient": 43320,
+      "divine": 35264
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "void-spirit",
+      "skywrath-mage",
+      "timbersaw",
+      "puck",
+      "hoodwink",
+      "tidehunter"
+    ],
+    "weakAgainst": [
+      "largo",
+      "doom",
+      "techies",
+      "pangolier",
+      "axe",
+      "shadow-demon"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Blood Grenade",
+      "Sentry Ward",
+      "Observer and Sentry Wards",
+      "Faerie Fire"
+    ],
+    "coreItems": [
+      "Vitality Booster",
+      "Essence Distiller",
+      "Consecrated Wraps",
+      "Staff of Wizardry",
+      "Blink Dagger"
+    ]
   },
   {
     "id": "ogre-magi",
@@ -3717,29 +3924,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Initiator"
     ],
-    "overallWin": 0.501,
+    "overallWin": 0.505,
     "winByBracket": {
-      "herald": 0.526,
-      "guardian": 0.516,
-      "crusader": 0.506,
-      "archon": 0.502,
-      "legend": 0.499,
-      "ancient": 0.493,
-      "divine": 0.487
+      "herald": 0.522,
+      "guardian": 0.518,
+      "crusader": 0.51,
+      "archon": 0.507,
+      "legend": 0.504,
+      "ancient": 0.495,
+      "divine": 0.489
     },
     "pickByBracket": {
-      "herald": 11277,
-      "guardian": 42646,
-      "crusader": 88104,
-      "archon": 147803,
-      "legend": 145631,
-      "ancient": 70657,
-      "divine": 34582
+      "herald": 9591,
+      "guardian": 36191,
+      "crusader": 77248,
+      "archon": 129673,
+      "legend": 124579,
+      "ancient": 60485,
+      "divine": 29808
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "bristleback",
+      "marci",
+      "terrorblade",
+      "zeus",
+      "faceless-void",
+      "chaos-knight"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "phoenix",
+      "dawnbreaker",
+      "kez",
+      "slardar",
+      "techies"
+    ],
+    "startItems": [
+      "Gauntlets of Strength",
+      "Tango",
+      "Iron Branch",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Arcane Boots",
+      "Hand of Midas",
+      "Ogre Axe",
+      "Staff of Wizardry",
+      "Blink Dagger"
+    ]
   },
   {
     "id": "omniknight",
@@ -3753,27 +3987,28 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Nuker"
     ],
-    "overallWin": 0.543,
+    "overallWin": 0.542,
     "winByBracket": {
-      "herald": 0.513,
-      "guardian": 0.516,
-      "crusader": 0.529,
-      "archon": 0.54,
-      "legend": 0.544,
+      "herald": 0.517,
+      "guardian": 0.524,
+      "crusader": 0.53,
+      "archon": 0.535,
+      "legend": 0.547,
       "ancient": 0.548,
-      "divine": 0.553
+      "divine": 0.547
     },
     "pickByBracket": {
-      "herald": 2269,
-      "guardian": 9039,
-      "crusader": 21733,
-      "archon": 47617,
-      "legend": 70600,
-      "ancient": 51052,
-      "divine": 42569
+      "herald": 2590,
+      "guardian": 10405,
+      "crusader": 24464,
+      "archon": 53071,
+      "legend": 71074,
+      "ancient": 50369,
+      "divine": 41013
     },
     "counters": [
-      "shadow-fiend"
+      "shadow-fiend",
+      "pudge"
     ],
     "weakAgainst": [],
     "startItems": [
@@ -3805,29 +4040,42 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Escape"
     ],
-    "overallWin": 0.509,
+    "overallWin": 0.508,
     "winByBracket": {
-      "herald": 0.463,
-      "guardian": 0.484,
-      "crusader": 0.483,
-      "archon": 0.502,
-      "legend": 0.508,
-      "ancient": 0.522,
-      "divine": 0.532
+      "herald": 0.459,
+      "guardian": 0.47,
+      "crusader": 0.482,
+      "archon": 0.499,
+      "legend": 0.512,
+      "ancient": 0.526,
+      "divine": 0.525
     },
     "pickByBracket": {
-      "herald": 1640,
-      "guardian": 6243,
-      "crusader": 14745,
-      "archon": 28230,
-      "legend": 36387,
-      "ancient": 24615,
-      "divine": 20245
+      "herald": 1455,
+      "guardian": 5637,
+      "crusader": 12489,
+      "archon": 24268,
+      "legend": 29515,
+      "ancient": 20022,
+      "divine": 16858
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Observer and Sentry Wards",
+      "Blood Grenade",
+      "Magic Stick",
+      "Faerie Fire"
+    ],
+    "coreItems": [
+      "Arcane Boots",
+      "Blink Dagger",
+      "Ghost Scepter",
+      "Glimmer Cape",
+      "Mekansm"
+    ]
   },
   {
     "id": "outworld-devourer",
@@ -3841,42 +4089,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.477,
+    "overallWin": 0.481,
     "winByBracket": {
       "herald": 0.443,
-      "guardian": 0.451,
-      "crusader": 0.466,
-      "archon": 0.474,
-      "legend": 0.484,
-      "ancient": 0.485,
-      "divine": 0.488
+      "guardian": 0.453,
+      "crusader": 0.462,
+      "archon": 0.483,
+      "legend": 0.487,
+      "ancient": 0.488,
+      "divine": 0.492
     },
     "pickByBracket": {
-      "herald": 4051,
-      "guardian": 13293,
-      "crusader": 27917,
-      "archon": 52122,
-      "legend": 64589,
-      "ancient": 37678,
-      "divine": 24857
+      "herald": 3345,
+      "guardian": 10654,
+      "crusader": 22464,
+      "archon": 42163,
+      "legend": 49076,
+      "ancient": 29295,
+      "divine": 19829
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [
-      "Iron Branch",
-      "Circlet",
-      "Tango",
-      "Faerie Fire",
-      "Observer Ward",
-      "Mantle of Intelligence"
-    ],
-    "coreItems": [
-      "Staff of Wizardry",
-      "Blink Dagger",
-      "Blade of Alacrity",
-      "Force Staff",
-      "Witch Blade"
-    ]
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "pangolier",
@@ -3893,24 +4128,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Initiator"
     ],
-    "overallWin": 0.457,
+    "overallWin": 0.454,
     "winByBracket": {
-      "herald": 0.44,
-      "guardian": 0.443,
+      "herald": 0.41,
+      "guardian": 0.447,
       "crusader": 0.444,
-      "archon": 0.445,
-      "legend": 0.463,
-      "ancient": 0.468,
-      "divine": 0.464
+      "archon": 0.45,
+      "legend": 0.449,
+      "ancient": 0.464,
+      "divine": 0.47
     },
     "pickByBracket": {
-      "herald": 1324,
-      "guardian": 4046,
-      "crusader": 8935,
-      "archon": 17136,
-      "legend": 22733,
-      "ancient": 16671,
-      "divine": 15833
+      "herald": 1250,
+      "guardian": 3643,
+      "crusader": 8162,
+      "archon": 15455,
+      "legend": 19440,
+      "ancient": 14026,
+      "divine": 13427
     },
     "counters": [],
     "weakAgainst": [],
@@ -3928,29 +4163,52 @@ export const HERO_DATA: readonly HeroData[] = [
       "Carry",
       "Escape"
     ],
-    "overallWin": 0.511,
+    "overallWin": 0.504,
     "winByBracket": {
-      "herald": 0.517,
+      "herald": 0.513,
       "guardian": 0.511,
-      "crusader": 0.514,
-      "archon": 0.514,
-      "legend": 0.511,
-      "ancient": 0.506,
-      "divine": 0.502
+      "crusader": 0.508,
+      "archon": 0.508,
+      "legend": 0.503,
+      "ancient": 0.498,
+      "divine": 0.49
     },
     "pickByBracket": {
-      "herald": 14884,
-      "guardian": 50837,
-      "crusader": 101252,
-      "archon": 169315,
-      "legend": 182444,
-      "ancient": 102896,
-      "divine": 69530
+      "herald": 12058,
+      "guardian": 39564,
+      "crusader": 77737,
+      "archon": 123311,
+      "legend": 120583,
+      "ancient": 65184,
+      "divine": 42360
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "ogre-magi",
+      "dragon-knight",
+      "mars"
+    ],
+    "weakAgainst": [
+      "rubick",
+      "disruptor",
+      "shadow-fiend",
+      "sniper",
+      "jakiro"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Quelling Blade",
+      "Tango",
+      "Magic Stick",
+      "Faerie Fire",
+      "Circlet"
+    ],
+    "coreItems": [
+      "Mithril Hammer",
+      "Broadsword",
+      "Battle Fury",
+      "Ogre Axe",
+      "Desolator"
+    ]
   },
   {
     "id": "phantom-lancer",
@@ -3965,33 +4223,32 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Nuker"
     ],
-    "overallWin": 0.503,
+    "overallWin": 0.513,
     "winByBracket": {
-      "herald": 0.522,
-      "guardian": 0.512,
-      "crusader": 0.507,
-      "archon": 0.502,
-      "legend": 0.501,
-      "ancient": 0.499,
-      "divine": 0.5
+      "herald": 0.52,
+      "guardian": 0.517,
+      "crusader": 0.513,
+      "archon": 0.513,
+      "legend": 0.512,
+      "ancient": 0.513,
+      "divine": 0.506
     },
     "pickByBracket": {
-      "herald": 9391,
-      "guardian": 33199,
-      "crusader": 68120,
-      "archon": 112077,
-      "legend": 114193,
-      "ancient": 61064,
-      "divine": 41745
+      "herald": 7328,
+      "guardian": 25370,
+      "crusader": 51735,
+      "archon": 82844,
+      "legend": 78413,
+      "ancient": 41491,
+      "divine": 28419
     },
     "counters": [
-      "mars",
-      "invoker"
+      "mars"
     ],
     "weakAgainst": [
       "snapfire",
-      "rubick",
       "hoodwink",
+      "rubick",
       "tusk",
       "shadow-fiend"
     ],
@@ -3999,15 +4256,15 @@ export const HERO_DATA: readonly HeroData[] = [
       "Iron Branch",
       "Circlet",
       "Tango",
-      "Quelling Blade",
       "Faerie Fire",
+      "Quelling Blade",
       "Magic Stick"
     ],
     "coreItems": [
       "Blade of Alacrity",
-      "Ogre Axe",
       "Diadem",
-      "Staff of Wizardry",
+      "Manta Style",
+      "Ogre Axe",
       "Point Booster"
     ]
   },
@@ -4025,29 +4282,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Disabler"
     ],
-    "overallWin": 0.498,
+    "overallWin": 0.488,
     "winByBracket": {
-      "herald": 0.474,
-      "guardian": 0.491,
-      "crusader": 0.49,
-      "archon": 0.493,
-      "legend": 0.498,
-      "ancient": 0.506,
-      "divine": 0.507
+      "herald": 0.479,
+      "guardian": 0.463,
+      "crusader": 0.475,
+      "archon": 0.486,
+      "legend": 0.487,
+      "ancient": 0.494,
+      "divine": 0.504
     },
     "pickByBracket": {
       "herald": 1354,
-      "guardian": 5160,
-      "crusader": 11838,
-      "archon": 23141,
-      "legend": 29275,
-      "ancient": 19452,
-      "divine": 15471
+      "guardian": 5078,
+      "crusader": 11822,
+      "archon": 22812,
+      "legend": 26071,
+      "ancient": 16571,
+      "divine": 13521
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "dark-seer",
+      "marci",
+      "razor",
+      "ogre-magi",
+      "bristleback",
+      "void-spirit"
+    ],
+    "weakAgainst": [
+      "keeper-of-the-light",
+      "juggernaut",
+      "bane",
+      "huskar",
+      "earth-spirit",
+      "doom"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Faerie Fire",
+      "Blood Grenade",
+      "Smoke of Deceit",
+      "Observer and Sentry Wards"
+    ],
+    "coreItems": [
+      "Aghanim's Shard",
+      "Platemail",
+      "Spirit Vessel",
+      "Diadem",
+      "Staff of Wizardry"
+    ]
   },
   {
     "id": "primal-beast",
@@ -4061,40 +4345,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Disabler"
     ],
-    "overallWin": 0.497,
+    "overallWin": 0.493,
     "winByBracket": {
-      "herald": 0.495,
-      "guardian": 0.485,
-      "crusader": 0.489,
+      "herald": 0.47,
+      "guardian": 0.488,
+      "crusader": 0.491,
       "archon": 0.491,
-      "legend": 0.491,
-      "ancient": 0.505,
-      "divine": 0.51
+      "legend": 0.489,
+      "ancient": 0.497,
+      "divine": 0.499
     },
     "pickByBracket": {
-      "herald": 2827,
-      "guardian": 10395,
-      "crusader": 24489,
-      "archon": 46945,
-      "legend": 63008,
-      "ancient": 46633,
-      "divine": 43359
+      "herald": 2598,
+      "guardian": 9372,
+      "crusader": 21966,
+      "archon": 43539,
+      "legend": 57392,
+      "ancient": 43722,
+      "divine": 41678
     },
     "counters": [
       "shadow-shaman",
       "queen-of-pain",
-      "techies",
       "centaur-warrunner",
-      "warlock",
-      "bristleback"
+      "techies",
+      "snapfire",
+      "warlock"
     ],
     "weakAgainst": [
-      "shadow-demon",
-      "largo",
       "clockwerk",
-      "kez",
+      "largo",
+      "invoker",
       "razor",
-      "invoker"
+      "kez",
+      "shadow-demon"
     ],
     "startItems": [
       "Iron Branch",
@@ -4125,37 +4409,37 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.482,
+    "overallWin": 0.484,
     "winByBracket": {
-      "herald": 0.451,
-      "guardian": 0.458,
-      "crusader": 0.461,
-      "archon": 0.471,
-      "legend": 0.487,
-      "ancient": 0.492,
-      "divine": 0.502
+      "herald": 0.461,
+      "guardian": 0.454,
+      "crusader": 0.463,
+      "archon": 0.467,
+      "legend": 0.485,
+      "ancient": 0.504,
+      "divine": 0.51
     },
     "pickByBracket": {
-      "herald": 1572,
-      "guardian": 4982,
-      "crusader": 10419,
-      "archon": 19850,
-      "legend": 26189,
-      "ancient": 18257,
-      "divine": 15915
+      "herald": 1494,
+      "guardian": 4481,
+      "crusader": 9310,
+      "archon": 17221,
+      "legend": 21770,
+      "ancient": 15430,
+      "divine": 13859
     },
     "counters": [
       "silencer",
-      "marci",
       "weaver",
-      "ursa",
+      "marci",
       "skywrath-mage",
-      "razor"
+      "viper",
+      "dark-willow"
     ],
     "weakAgainst": [
       "bane",
-      "nyx-assassin",
       "night-stalker",
+      "nyx-assassin",
       "centaur-warrunner",
       "faceless-void",
       "axe"
@@ -4189,40 +4473,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Nuker"
     ],
-    "overallWin": 0.489,
+    "overallWin": 0.492,
     "winByBracket": {
-      "herald": 0.51,
-      "guardian": 0.504,
-      "crusader": 0.503,
-      "archon": 0.492,
-      "legend": 0.484,
-      "ancient": 0.481,
+      "herald": 0.52,
+      "guardian": 0.51,
+      "crusader": 0.505,
+      "archon": 0.496,
+      "legend": 0.487,
+      "ancient": 0.483,
       "divine": 0.477
     },
     "pickByBracket": {
-      "herald": 14532,
-      "guardian": 56106,
-      "crusader": 129187,
-      "archon": 240299,
-      "legend": 263082,
-      "ancient": 150412,
-      "divine": 107170
+      "herald": 12571,
+      "guardian": 47727,
+      "crusader": 111959,
+      "archon": 208380,
+      "legend": 220296,
+      "ancient": 126263,
+      "divine": 90716
     },
     "counters": [
       "morphling",
+      "lina",
       "gyrocopter",
       "dark-willow",
-      "lina",
-      "clinkz",
-      "nature-s-prophet"
+      "wraith-king",
+      "clinkz"
     ],
     "weakAgainst": [
       "drow-ranger",
-      "terrorblade",
       "earth-spirit",
-      "phoenix",
       "largo",
-      "doom"
+      "phoenix",
+      "doom",
+      "witch-doctor"
     ],
     "startItems": [
       "Iron Branch",
@@ -4251,29 +4535,51 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Pusher"
     ],
-    "overallWin": 0.467,
+    "overallWin": 0.471,
     "winByBracket": {
-      "herald": 0.448,
-      "guardian": 0.454,
-      "crusader": 0.451,
-      "archon": 0.466,
-      "legend": 0.473,
-      "ancient": 0.475,
-      "divine": 0.478
+      "herald": 0.464,
+      "guardian": 0.441,
+      "crusader": 0.456,
+      "archon": 0.467,
+      "legend": 0.476,
+      "ancient": 0.486,
+      "divine": 0.495
     },
     "pickByBracket": {
-      "herald": 3993,
-      "guardian": 13842,
-      "crusader": 27859,
-      "archon": 48840,
-      "legend": 54914,
-      "ancient": 32078,
-      "divine": 20542
+      "herald": 3562,
+      "guardian": 11971,
+      "crusader": 23996,
+      "archon": 40552,
+      "legend": 42194,
+      "ancient": 24251,
+      "divine": 15592
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "dragon-knight",
+      "timbersaw",
+      "disruptor",
+      "tusk"
+    ],
+    "weakAgainst": [
+      "jakiro",
+      "snapfire",
+      "shadow-fiend"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Observer and Sentry Wards",
+      "Blood Grenade",
+      "Faerie Fire",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Arcane Boots",
+      "Glimmer Cape",
+      "Aether Lens",
+      "Staff of Wizardry",
+      "Vitality Booster"
+    ]
   },
   {
     "id": "queen-of-pain",
@@ -4287,29 +4593,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Escape"
     ],
-    "overallWin": 0.485,
+    "overallWin": 0.484,
     "winByBracket": {
-      "herald": 0.488,
-      "guardian": 0.487,
-      "crusader": 0.481,
-      "archon": 0.481,
-      "legend": 0.485,
-      "ancient": 0.487,
-      "divine": 0.493
+      "herald": 0.487,
+      "guardian": 0.477,
+      "crusader": 0.484,
+      "archon": 0.482,
+      "legend": 0.482,
+      "ancient": 0.486,
+      "divine": 0.489
     },
     "pickByBracket": {
-      "herald": 4937,
-      "guardian": 18103,
-      "crusader": 40393,
-      "archon": 80115,
-      "legend": 101861,
-      "ancient": 63072,
-      "divine": 44878
+      "herald": 4435,
+      "guardian": 16059,
+      "crusader": 37121,
+      "archon": 73535,
+      "legend": 88283,
+      "ancient": 54727,
+      "divine": 39609
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "timbersaw",
+      "ursa",
+      "sand-king",
+      "marci",
+      "shadow-shaman",
+      "bristleback"
+    ],
+    "weakAgainst": [
+      "largo",
+      "keeper-of-the-light",
+      "treant-protector",
+      "pangolier",
+      "morphling",
+      "clockwerk"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Observer Ward",
+      "Faerie Fire",
+      "Magic Stick",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Staff of Wizardry",
+      "Kaya",
+      "Point Booster",
+      "Blade of Alacrity"
+    ]
   },
   {
     "id": "razor",
@@ -4324,31 +4657,31 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Pusher"
     ],
-    "overallWin": 0.495,
+    "overallWin": 0.5,
     "winByBracket": {
-      "herald": 0.487,
-      "guardian": 0.492,
-      "crusader": 0.498,
-      "archon": 0.5,
-      "legend": 0.498,
-      "ancient": 0.488,
-      "divine": 0.483
+      "herald": 0.506,
+      "guardian": 0.493,
+      "crusader": 0.505,
+      "archon": 0.501,
+      "legend": 0.505,
+      "ancient": 0.491,
+      "divine": 0.489
     },
     "pickByBracket": {
-      "herald": 5574,
-      "guardian": 16239,
-      "crusader": 28470,
-      "archon": 47373,
-      "legend": 51704,
-      "ancient": 28495,
-      "divine": 16464
+      "herald": 5015,
+      "guardian": 14400,
+      "crusader": 26930,
+      "archon": 43799,
+      "legend": 45697,
+      "ancient": 25048,
+      "divine": 14506
     },
     "counters": [
       "gyrocopter",
       "skywrath-mage",
       "marci",
-      "primal-beast",
       "ancient-apparition",
+      "primal-beast",
       "warlock"
     ],
     "weakAgainst": [
@@ -4357,7 +4690,7 @@ export const HERO_DATA: readonly HeroData[] = [
       "doom",
       "shadow-shaman",
       "hoodwink",
-      "lion"
+      "pangolier"
     ],
     "startItems": [
       "Iron Branch",
@@ -4387,24 +4720,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Disabler"
     ],
-    "overallWin": 0.542,
+    "overallWin": 0.539,
     "winByBracket": {
-      "herald": 0.539,
+      "herald": 0.531,
       "guardian": 0.546,
-      "crusader": 0.547,
-      "archon": 0.55,
+      "crusader": 0.545,
+      "archon": 0.545,
       "legend": 0.541,
-      "ancient": 0.539,
-      "divine": 0.524
+      "ancient": 0.53,
+      "divine": 0.522
     },
     "pickByBracket": {
-      "herald": 8979,
-      "guardian": 32669,
-      "crusader": 70641,
-      "archon": 129405,
-      "legend": 153288,
-      "ancient": 92420,
-      "divine": 64987
+      "herald": 7000,
+      "guardian": 24392,
+      "crusader": 51858,
+      "archon": 92596,
+      "legend": 98717,
+      "ancient": 57290,
+      "divine": 39081
     },
     "counters": [],
     "weakAgainst": [],
@@ -4424,24 +4757,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Disabler"
     ],
-    "overallWin": 0.49,
+    "overallWin": 0.488,
     "winByBracket": {
-      "herald": 0.467,
-      "guardian": 0.479,
-      "crusader": 0.481,
-      "archon": 0.485,
-      "legend": 0.492,
+      "herald": 0.488,
+      "guardian": 0.48,
+      "crusader": 0.477,
+      "archon": 0.484,
+      "legend": 0.489,
       "ancient": 0.493,
-      "divine": 0.5
+      "divine": 0.494
     },
     "pickByBracket": {
-      "herald": 2013,
-      "guardian": 8330,
-      "crusader": 19264,
-      "archon": 37756,
-      "legend": 49618,
-      "ancient": 35023,
-      "divine": 32022
+      "herald": 1947,
+      "guardian": 7778,
+      "crusader": 18702,
+      "archon": 35496,
+      "legend": 44380,
+      "ancient": 30968,
+      "divine": 27125
     },
     "counters": [
       "skywrath-mage",
@@ -4453,26 +4786,26 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "weakAgainst": [
       "alchemist",
-      "chen",
       "keeper-of-the-light",
       "shadow-demon",
       "treant-protector",
-      "invoker"
+      "invoker",
+      "grimstroke"
     ],
     "startItems": [
       "Iron Branch",
       "Faerie Fire",
-      "Observer and Sentry Wards",
       "Tango",
+      "Observer and Sentry Wards",
       "Blood Grenade",
-      "Smoke of Deceit"
+      "Sentry Ward"
     ],
     "coreItems": [
       "Arcane Boots",
       "Blink Dagger",
       "Essence Distiller",
       "Staff of Wizardry",
-      "Eul's Scepter of Divinity"
+      "Pavise"
     ]
   },
   {
@@ -4487,29 +4820,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.488,
+    "overallWin": 0.486,
     "winByBracket": {
-      "herald": 0.492,
-      "guardian": 0.484,
-      "crusader": 0.484,
-      "archon": 0.485,
-      "legend": 0.486,
-      "ancient": 0.491,
-      "divine": 0.496
+      "herald": 0.478,
+      "guardian": 0.475,
+      "crusader": 0.483,
+      "archon": 0.48,
+      "legend": 0.485,
+      "ancient": 0.493,
+      "divine": 0.495
     },
     "pickByBracket": {
-      "herald": 6577,
-      "guardian": 27147,
-      "crusader": 66490,
-      "archon": 142319,
-      "legend": 199494,
-      "ancient": 133219,
-      "divine": 96682
+      "herald": 5655,
+      "guardian": 22315,
+      "crusader": 54903,
+      "archon": 117746,
+      "legend": 157801,
+      "ancient": 105997,
+      "divine": 79339
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "medusa",
+      "phantom-assassin",
+      "weaver",
+      "phantom-lancer",
+      "undying",
+      "ancient-apparition"
+    ],
+    "weakAgainst": [
+      "earth-spirit",
+      "enigma",
+      "lone-druid",
+      "bane",
+      "lycan",
+      "mirana"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Observer and Sentry Wards",
+      "Blood Grenade",
+      "Faerie Fire",
+      "Circlet"
+    ],
+    "coreItems": [
+      "Essence Distiller",
+      "Aghanim's Shard",
+      "Blink Dagger",
+      "Arcane Boots",
+      "Vitality Booster"
+    ]
   },
   {
     "id": "sand-king",
@@ -4527,38 +4887,38 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.52,
     "winByBracket": {
-      "herald": 0.52,
-      "guardian": 0.531,
-      "crusader": 0.531,
-      "archon": 0.526,
+      "herald": 0.537,
+      "guardian": 0.529,
+      "crusader": 0.523,
+      "archon": 0.525,
       "legend": 0.521,
-      "ancient": 0.514,
-      "divine": 0.512
+      "ancient": 0.515,
+      "divine": 0.509
     },
     "pickByBracket": {
-      "herald": 5362,
-      "guardian": 20470,
-      "crusader": 48301,
-      "archon": 100667,
-      "legend": 140808,
-      "ancient": 98595,
-      "divine": 79041
+      "herald": 5153,
+      "guardian": 18855,
+      "crusader": 43521,
+      "archon": 87524,
+      "legend": 113727,
+      "ancient": 77692,
+      "divine": 63646
     },
     "counters": [
-      "disruptor",
       "lion",
-      "jakiro",
+      "disruptor",
       "void-spirit",
-      "centaur-warrunner",
+      "dark-willow",
+      "jakiro",
       "underlord"
     ],
     "weakAgainst": [
+      "largo",
+      "kez",
       "dragon-knight",
-      "phoenix",
-      "queen-of-pain",
       "invoker",
-      "bristleback",
-      "doom"
+      "phoenix",
+      "queen-of-pain"
     ],
     "startItems": [
       "Iron Branch",
@@ -4566,14 +4926,14 @@ export const HERO_DATA: readonly HeroData[] = [
       "Observer Ward",
       "Sentry Ward",
       "Faerie Fire",
-      "Quelling Blade"
+      "Circlet"
     ],
     "coreItems": [
       "Ogre Axe",
       "Staff of Wizardry",
-      "Point Booster",
       "Blade of Alacrity",
-      "Aghanim's Scepter"
+      "Aghanim's Scepter",
+      "Point Booster"
     ]
   },
   {
@@ -4589,42 +4949,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Nuker"
     ],
-    "overallWin": 0.476,
+    "overallWin": 0.477,
     "winByBracket": {
-      "herald": 0.428,
-      "guardian": 0.436,
-      "crusader": 0.45,
-      "archon": 0.469,
-      "legend": 0.485,
-      "ancient": 0.485,
-      "divine": 0.489
+      "herald": 0.42,
+      "guardian": 0.425,
+      "crusader": 0.449,
+      "archon": 0.475,
+      "legend": 0.48,
+      "ancient": 0.494,
+      "divine": 0.493
     },
     "pickByBracket": {
-      "herald": 2016,
-      "guardian": 7283,
-      "crusader": 17039,
-      "archon": 33543,
-      "legend": 45137,
-      "ancient": 31619,
-      "divine": 28651
+      "herald": 1829,
+      "guardian": 5950,
+      "crusader": 13436,
+      "archon": 26348,
+      "legend": 33990,
+      "ancient": 23330,
+      "divine": 23357
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [
-      "Iron Branch",
-      "Tango",
-      "Blood Grenade",
-      "Observer and Sentry Wards",
-      "Faerie Fire",
-      "Sentry Ward"
-    ],
-    "coreItems": [
-      "Blink Dagger",
-      "Arcane Boots",
-      "Aghanim's Shard",
-      "Essence Distiller",
-      "Vitality Booster"
-    ]
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "shadow-fiend",
@@ -4637,31 +4984,31 @@ export const HERO_DATA: readonly HeroData[] = [
       "Carry",
       "Nuker"
     ],
-    "overallWin": 0.477,
+    "overallWin": 0.474,
     "winByBracket": {
-      "herald": 0.471,
-      "guardian": 0.476,
-      "crusader": 0.479,
-      "archon": 0.481,
-      "legend": 0.478,
-      "ancient": 0.47,
-      "divine": 0.465
+      "herald": 0.466,
+      "guardian": 0.477,
+      "crusader": 0.48,
+      "archon": 0.478,
+      "legend": 0.471,
+      "ancient": 0.473,
+      "divine": 0.453
     },
     "pickByBracket": {
-      "herald": 8522,
-      "guardian": 26571,
-      "crusader": 52766,
-      "archon": 87100,
-      "legend": 86665,
-      "ancient": 43356,
-      "divine": 24096
+      "herald": 7889,
+      "guardian": 23817,
+      "crusader": 48298,
+      "archon": 79289,
+      "legend": 75727,
+      "ancient": 38245,
+      "divine": 21700
     },
     "counters": [
       "medusa",
       "earthshaker",
       "night-stalker",
       "undying",
-      "pugna",
+      "slark",
       "disruptor"
     ],
     "weakAgainst": [
@@ -4704,29 +5051,29 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.529,
     "winByBracket": {
-      "herald": 0.527,
-      "guardian": 0.53,
-      "crusader": 0.531,
+      "herald": 0.529,
+      "guardian": 0.531,
+      "crusader": 0.529,
       "archon": 0.53,
-      "legend": 0.53,
-      "ancient": 0.526,
-      "divine": 0.521
+      "legend": 0.532,
+      "ancient": 0.527,
+      "divine": 0.52
     },
     "pickByBracket": {
-      "herald": 11174,
-      "guardian": 40727,
-      "crusader": 81600,
-      "archon": 136969,
-      "legend": 140273,
-      "ancient": 74875,
-      "divine": 41948
+      "herald": 9546,
+      "guardian": 34310,
+      "crusader": 70133,
+      "archon": 116102,
+      "legend": 116200,
+      "ancient": 61268,
+      "divine": 35314
     },
     "counters": [
-      "razor",
       "kunkka",
+      "razor",
       "ring-master",
       "nature-s-prophet",
-      "dark-willow",
+      "bristleback",
       "crystal-maiden"
     ],
     "weakAgainst": [
@@ -4735,7 +5082,7 @@ export const HERO_DATA: readonly HeroData[] = [
       "hoodwink",
       "primal-beast",
       "beastmaster",
-      "juggernaut"
+      "sniper"
     ],
     "startItems": [
       "Iron Branch",
@@ -4767,56 +5114,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Nuker"
     ],
-    "overallWin": 0.525,
+    "overallWin": 0.529,
     "winByBracket": {
-      "herald": 0.551,
-      "guardian": 0.542,
-      "crusader": 0.534,
-      "archon": 0.526,
-      "legend": 0.522,
-      "ancient": 0.516,
-      "divine": 0.518
+      "herald": 0.56,
+      "guardian": 0.544,
+      "crusader": 0.537,
+      "archon": 0.533,
+      "legend": 0.525,
+      "ancient": 0.521,
+      "divine": 0.514
     },
     "pickByBracket": {
-      "herald": 6280,
-      "guardian": 25277,
-      "crusader": 56662,
-      "archon": 104760,
-      "legend": 114246,
-      "ancient": 61141,
-      "divine": 35609
+      "herald": 5553,
+      "guardian": 22269,
+      "crusader": 50947,
+      "archon": 94085,
+      "legend": 99376,
+      "ancient": 53822,
+      "divine": 32448
     },
-    "counters": [
-      "ursa",
-      "lina",
-      "slardar",
-      "jakiro",
-      "tidehunter",
-      "timbersaw"
-    ],
-    "weakAgainst": [
-      "largo",
-      "puck",
-      "spirit-breaker",
-      "keeper-of-the-light",
-      "doom",
-      "faceless-void"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Tango",
-      "Blood Grenade",
-      "Observer and Sentry Wards",
-      "Faerie Fire",
-      "Sentry Ward"
-    ],
-    "coreItems": [
-      "Arcane Boots",
-      "Staff of Wizardry",
-      "Force Staff",
-      "Glimmer Cape",
-      "Pavise"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "skywrath-mage",
@@ -4830,29 +5150,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.498,
+    "overallWin": 0.497,
     "winByBracket": {
-      "herald": 0.5,
-      "guardian": 0.5,
-      "crusader": 0.503,
-      "archon": 0.499,
-      "legend": 0.496,
-      "ancient": 0.495,
-      "divine": 0.494
+      "herald": 0.491,
+      "guardian": 0.502,
+      "crusader": 0.499,
+      "archon": 0.496,
+      "legend": 0.499,
+      "ancient": 0.496,
+      "divine": 0.493
     },
     "pickByBracket": {
-      "herald": 8585,
-      "guardian": 30460,
-      "crusader": 60602,
-      "archon": 99842,
-      "legend": 103480,
-      "ancient": 56690,
-      "divine": 36019
+      "herald": 8022,
+      "guardian": 27319,
+      "crusader": 55592,
+      "archon": 91151,
+      "legend": 91161,
+      "ancient": 49732,
+      "divine": 32892
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "ancient-apparition",
+      "anti-mage",
+      "queen-of-pain",
+      "dragon-knight",
+      "witch-doctor",
+      "lina"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "monkey-king",
+      "clinkz",
+      "nyx-assassin",
+      "viper",
+      "ring-master"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Circlet",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Mantle of Intelligence"
+    ],
+    "coreItems": [
+      "Staff of Wizardry",
+      "Arcane Boots",
+      "Vitality Booster",
+      "Rod of Atos",
+      "Aghanim's Shard"
+    ]
   },
   {
     "id": "slardar",
@@ -4868,24 +5215,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Escape"
     ],
-    "overallWin": 0.503,
+    "overallWin": 0.501,
     "winByBracket": {
-      "herald": 0.524,
-      "guardian": 0.511,
-      "crusader": 0.506,
-      "archon": 0.505,
-      "legend": 0.501,
-      "ancient": 0.498,
-      "divine": 0.491
+      "herald": 0.509,
+      "guardian": 0.514,
+      "crusader": 0.514,
+      "archon": 0.502,
+      "legend": 0.496,
+      "ancient": 0.494,
+      "divine": 0.487
     },
     "pickByBracket": {
-      "herald": 4442,
-      "guardian": 15350,
-      "crusader": 29765,
-      "archon": 49110,
-      "legend": 50264,
-      "ancient": 27320,
-      "divine": 15488
+      "herald": 3855,
+      "guardian": 13526,
+      "crusader": 27382,
+      "archon": 45638,
+      "legend": 44636,
+      "ancient": 23842,
+      "divine": 13612
     },
     "counters": [],
     "weakAgainst": [],
@@ -4905,29 +5252,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.494,
+    "overallWin": 0.495,
     "winByBracket": {
-      "herald": 0.532,
-      "guardian": 0.523,
-      "crusader": 0.506,
-      "archon": 0.491,
-      "legend": 0.488,
-      "ancient": 0.487,
-      "divine": 0.492
+      "herald": 0.545,
+      "guardian": 0.518,
+      "crusader": 0.509,
+      "archon": 0.496,
+      "legend": 0.485,
+      "ancient": 0.488,
+      "divine": 0.495
     },
     "pickByBracket": {
-      "herald": 6406,
-      "guardian": 23139,
-      "crusader": 51873,
-      "archon": 98928,
-      "legend": 122156,
-      "ancient": 73646,
-      "divine": 52547
+      "herald": 5750,
+      "guardian": 20635,
+      "crusader": 46760,
+      "archon": 89514,
+      "legend": 105309,
+      "ancient": 63818,
+      "divine": 46228
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "warlock",
+      "beastmaster",
+      "earth-spirit",
+      "dark-willow",
+      "hoodwink",
+      "ember-spirit"
+    ],
+    "weakAgainst": [
+      "leshrac",
+      "witch-doctor",
+      "techies",
+      "treant-protector",
+      "spirit-breaker",
+      "shadow-fiend"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Faerie Fire",
+      "Tango",
+      "Magic Stick",
+      "Quelling Blade"
+    ],
+    "coreItems": [
+      "Blade of Alacrity",
+      "Diffusal Blade",
+      "Ogre Axe",
+      "Staff of Wizardry",
+      "Point Booster"
+    ]
   },
   {
     "id": "snapfire",
@@ -4942,24 +5316,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Escape"
     ],
-    "overallWin": 0.453,
+    "overallWin": 0.454,
     "winByBracket": {
-      "herald": 0.449,
-      "guardian": 0.459,
-      "crusader": 0.459,
-      "archon": 0.459,
-      "legend": 0.453,
-      "ancient": 0.448,
-      "divine": 0.445
+      "herald": 0.454,
+      "guardian": 0.469,
+      "crusader": 0.464,
+      "archon": 0.451,
+      "legend": 0.458,
+      "ancient": 0.444,
+      "divine": 0.446
     },
     "pickByBracket": {
-      "herald": 2962,
-      "guardian": 10351,
-      "crusader": 23533,
-      "archon": 46021,
-      "legend": 59487,
-      "ancient": 38402,
-      "divine": 23687
+      "herald": 2591,
+      "guardian": 9527,
+      "crusader": 21726,
+      "archon": 41931,
+      "legend": 50173,
+      "ancient": 31029,
+      "divine": 19361
     },
     "counters": [],
     "weakAgainst": [],
@@ -4977,29 +5351,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Carry",
       "Nuker"
     ],
-    "overallWin": 0.505,
+    "overallWin": 0.506,
     "winByBracket": {
-      "herald": 0.516,
-      "guardian": 0.511,
-      "crusader": 0.51,
+      "herald": 0.519,
+      "guardian": 0.517,
+      "crusader": 0.514,
       "archon": 0.509,
-      "legend": 0.502,
-      "ancient": 0.499,
-      "divine": 0.489
+      "legend": 0.506,
+      "ancient": 0.495,
+      "divine": 0.483
     },
     "pickByBracket": {
-      "herald": 16931,
-      "guardian": 56617,
-      "crusader": 113668,
-      "archon": 192718,
-      "legend": 192645,
-      "ancient": 92003,
-      "divine": 43649
+      "herald": 14533,
+      "guardian": 48576,
+      "crusader": 99469,
+      "archon": 165526,
+      "legend": 160002,
+      "ancient": 76570,
+      "divine": 36223
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "sven",
+      "ursa",
+      "zeus",
+      "lich",
+      "juggernaut",
+      "tiny"
+    ],
+    "weakAgainst": [
+      "warlock",
+      "tidehunter",
+      "doom",
+      "axe",
+      "rubick",
+      "kez"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Slippers of Agility",
+      "Circlet",
+      "Observer Ward",
+      "Tango",
+      "Faerie Fire"
+    ],
+    "coreItems": [
+      "Blade of Alacrity",
+      "Dragon Lance",
+      "Mithril Hammer",
+      "Staff of Wizardry",
+      "Maelstrom"
+    ]
   },
   {
     "id": "spectre",
@@ -5013,42 +5414,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Escape"
     ],
-    "overallWin": 0.542,
+    "overallWin": 0.545,
     "winByBracket": {
-      "herald": 0.558,
-      "guardian": 0.547,
+      "herald": 0.544,
+      "guardian": 0.549,
       "crusader": 0.544,
-      "archon": 0.542,
-      "legend": 0.543,
-      "ancient": 0.541,
-      "divine": 0.531
+      "archon": 0.549,
+      "legend": 0.544,
+      "ancient": 0.543,
+      "divine": 0.541
     },
     "pickByBracket": {
-      "herald": 5028,
-      "guardian": 20246,
-      "crusader": 45084,
-      "archon": 77946,
-      "legend": 77988,
-      "ancient": 39383,
-      "divine": 22256
+      "herald": 4512,
+      "guardian": 17646,
+      "crusader": 40177,
+      "archon": 71332,
+      "legend": 69002,
+      "ancient": 34155,
+      "divine": 19206
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [
-      "Iron Branch",
-      "Quelling Blade",
-      "Magic Stick",
-      "Tango",
-      "Circlet",
-      "Faerie Fire"
-    ],
-    "coreItems": [
-      "Sacred Relic",
-      "Talisman of Evasion",
-      "Radiance",
-      "Blade of Alacrity",
-      "Yasha"
-    ]
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "spirit-breaker",
@@ -5066,54 +5454,27 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.481,
     "winByBracket": {
-      "herald": 0.498,
-      "guardian": 0.491,
+      "herald": 0.496,
+      "guardian": 0.494,
       "crusader": 0.488,
-      "archon": 0.482,
-      "legend": 0.477,
+      "archon": 0.483,
+      "legend": 0.476,
       "ancient": 0.474,
-      "divine": 0.475
+      "divine": 0.476
     },
     "pickByBracket": {
-      "herald": 10024,
-      "guardian": 34492,
-      "crusader": 71166,
-      "archon": 122362,
-      "legend": 135568,
-      "ancient": 76293,
-      "divine": 48996
+      "herald": 8906,
+      "guardian": 30090,
+      "crusader": 62191,
+      "archon": 104852,
+      "legend": 109692,
+      "ancient": 60742,
+      "divine": 40211
     },
-    "counters": [
-      "clinkz",
-      "dawnbreaker",
-      "silencer",
-      "undying",
-      "terrorblade",
-      "morphling"
-    ],
-    "weakAgainst": [
-      "treant-protector",
-      "keeper-of-the-light",
-      "sniper",
-      "monkey-king",
-      "marci",
-      "tidehunter"
-    ],
-    "startItems": [
-      "Boots of Speed",
-      "Tango",
-      "Observer and Sentry Wards",
-      "Blood Grenade",
-      "Iron Branch",
-      "Sentry Ward"
-    ],
-    "coreItems": [
-      "Phase Boots",
-      "Blitz Knuckles",
-      "Drum of Endurance",
-      "Claymore",
-      "Shadow Blade"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "storm-spirit",
@@ -5129,54 +5490,54 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Disabler"
     ],
-    "overallWin": 0.489,
+    "overallWin": 0.492,
     "winByBracket": {
-      "herald": 0.479,
+      "herald": 0.466,
       "guardian": 0.482,
-      "crusader": 0.485,
-      "archon": 0.481,
-      "legend": 0.489,
+      "crusader": 0.481,
+      "archon": 0.488,
+      "legend": 0.494,
       "ancient": 0.497,
-      "divine": 0.502
+      "divine": 0.503
     },
     "pickByBracket": {
-      "herald": 3623,
-      "guardian": 12277,
-      "crusader": 25606,
-      "archon": 46301,
-      "legend": 56236,
-      "ancient": 37254,
-      "divine": 29860
+      "herald": 3512,
+      "guardian": 11305,
+      "crusader": 23851,
+      "archon": 42403,
+      "legend": 48904,
+      "ancient": 32597,
+      "divine": 26319
     },
     "counters": [
       "templar-assassin",
-      "dark-seer",
-      "void-spirit",
       "queen-of-pain",
       "alchemist",
-      "warlock"
+      "undying",
+      "lich",
+      "dark-seer"
     ],
     "weakAgainst": [
       "mirana",
       "treant-protector",
       "huskar",
-      "sniper",
       "dawnbreaker",
-      "marci"
+      "leshrac",
+      "sniper"
     ],
     "startItems": [
       "Iron Branch",
       "Tango",
       "Faerie Fire",
       "Observer Ward",
-      "Circlet",
-      "Magic Stick"
+      "Magic Stick",
+      "Sentry Ward"
     ],
     "coreItems": [
       "Ogre Axe",
+      "Oblivion Staff",
       "Staff of Wizardry",
       "Kaya",
-      "Oblivion Staff",
       "Blitz Knuckles"
     ]
   },
@@ -5194,40 +5555,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Nuker"
     ],
-    "overallWin": 0.519,
+    "overallWin": 0.516,
     "winByBracket": {
-      "herald": 0.504,
-      "guardian": 0.502,
+      "herald": 0.484,
+      "guardian": 0.503,
       "crusader": 0.508,
-      "archon": 0.519,
-      "legend": 0.522,
-      "ancient": 0.524,
-      "divine": 0.524
+      "archon": 0.513,
+      "legend": 0.52,
+      "ancient": 0.521,
+      "divine": 0.522
     },
     "pickByBracket": {
-      "herald": 7225,
-      "guardian": 25556,
-      "crusader": 53805,
-      "archon": 98455,
-      "legend": 118617,
-      "ancient": 76490,
-      "divine": 58956
+      "herald": 6335,
+      "guardian": 21891,
+      "crusader": 46162,
+      "archon": 81776,
+      "legend": 94030,
+      "ancient": 60863,
+      "divine": 49253
     },
     "counters": [
       "dark-seer",
-      "skywrath-mage",
       "ursa",
-      "centaur-warrunner",
+      "skywrath-mage",
       "lina",
-      "crystal-maiden"
+      "crystal-maiden",
+      "centaur-warrunner"
     ],
     "weakAgainst": [
       "sniper",
       "lion",
       "brewmaster",
-      "invoker",
       "ring-master",
-      "tiny"
+      "invoker",
+      "spirit-breaker"
     ],
     "startItems": [
       "Gauntlets of Strength",
@@ -5258,27 +5619,54 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.507,
     "winByBracket": {
-      "herald": 0.498,
-      "guardian": 0.509,
-      "crusader": 0.508,
-      "archon": 0.508,
-      "legend": 0.503,
-      "ancient": 0.507,
-      "divine": 0.512
+      "herald": 0.507,
+      "guardian": 0.504,
+      "crusader": 0.507,
+      "archon": 0.505,
+      "legend": 0.509,
+      "ancient": 0.51,
+      "divine": 0.509
     },
     "pickByBracket": {
-      "herald": 6767,
-      "guardian": 23818,
-      "crusader": 49148,
-      "archon": 84332,
-      "legend": 90446,
-      "ancient": 52698,
-      "divine": 37245
+      "herald": 5669,
+      "guardian": 19918,
+      "crusader": 41506,
+      "archon": 69009,
+      "legend": 69011,
+      "ancient": 39464,
+      "divine": 28472
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "disruptor",
+      "viper",
+      "undying",
+      "ogre-magi",
+      "crystal-maiden",
+      "slark"
+    ],
+    "weakAgainst": [
+      "monkey-king",
+      "bane",
+      "timbersaw",
+      "jakiro",
+      "phoenix",
+      "muerta"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Faerie Fire",
+      "Smoke of Deceit"
+    ],
+    "coreItems": [
+      "Arcane Boots",
+      "Pavise",
+      "Vitality Booster",
+      "Solar Crest",
+      "Consecrated Wraps"
+    ]
   },
   {
     "id": "templar-assassin",
@@ -5291,29 +5679,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Carry",
       "Escape"
     ],
-    "overallWin": 0.461,
+    "overallWin": 0.459,
     "winByBracket": {
-      "herald": 0.464,
-      "guardian": 0.457,
-      "crusader": 0.454,
-      "archon": 0.456,
-      "legend": 0.461,
-      "ancient": 0.475,
-      "divine": 0.469
+      "herald": 0.466,
+      "guardian": 0.439,
+      "crusader": 0.453,
+      "archon": 0.46,
+      "legend": 0.462,
+      "ancient": 0.467,
+      "divine": 0.461
     },
     "pickByBracket": {
-      "herald": 3291,
-      "guardian": 10942,
-      "crusader": 21286,
-      "archon": 32634,
-      "legend": 31132,
-      "ancient": 17334,
-      "divine": 11454
+      "herald": 3209,
+      "guardian": 10711,
+      "crusader": 21210,
+      "archon": 33559,
+      "legend": 31635,
+      "ancient": 16712,
+      "divine": 10973
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "crystal-maiden",
+      "kunkka",
+      "clinkz",
+      "lion",
+      "void-spirit",
+      "lina"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "monkey-king",
+      "storm-spirit",
+      "kez",
+      "largo",
+      "underlord"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Faerie Fire",
+      "Tango",
+      "Circlet",
+      "Magic Wand",
+      "Magic Stick"
+    ],
+    "coreItems": [
+      "Mithril Hammer",
+      "Desolator",
+      "Blink Dagger",
+      "Dragon Lance",
+      "Blade of Alacrity"
+    ]
   },
   {
     "id": "terrorblade",
@@ -5327,29 +5742,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Nuker"
     ],
-    "overallWin": 0.462,
+    "overallWin": 0.46,
     "winByBracket": {
-      "herald": 0.455,
-      "guardian": 0.461,
-      "crusader": 0.458,
-      "archon": 0.455,
-      "legend": 0.463,
-      "ancient": 0.462,
-      "divine": 0.481
+      "herald": 0.462,
+      "guardian": 0.454,
+      "crusader": 0.46,
+      "archon": 0.461,
+      "legend": 0.453,
+      "ancient": 0.468,
+      "divine": 0.47
     },
     "pickByBracket": {
-      "herald": 2792,
-      "guardian": 8578,
-      "crusader": 16423,
-      "archon": 24354,
-      "legend": 24630,
-      "ancient": 14233,
-      "divine": 12418
+      "herald": 2448,
+      "guardian": 7346,
+      "crusader": 13846,
+      "archon": 20701,
+      "legend": 19686,
+      "ancient": 11254,
+      "divine": 10123
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "void-spirit",
+      "dazzle",
+      "disruptor",
+      "beastmaster",
+      "underlord",
+      "pangolier"
+    ],
+    "weakAgainst": [
+      "centaur-warrunner",
+      "ember-spirit",
+      "ogre-magi",
+      "largo",
+      "dark-willow",
+      "jakiro"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Tango",
+      "Faerie Fire",
+      "Quelling Blade",
+      "Magic Stick"
+    ],
+    "coreItems": [
+      "Blade of Alacrity",
+      "Diadem",
+      "Manta Style",
+      "Yasha",
+      "Dragon Lance"
+    ]
   },
   {
     "id": "tidehunter",
@@ -5365,31 +5807,31 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Carry"
     ],
-    "overallWin": 0.5,
+    "overallWin": 0.497,
     "winByBracket": {
-      "herald": 0.492,
+      "herald": 0.514,
       "guardian": 0.503,
-      "crusader": 0.508,
-      "archon": 0.505,
-      "legend": 0.501,
-      "ancient": 0.492,
-      "divine": 0.488
+      "crusader": 0.509,
+      "archon": 0.502,
+      "legend": 0.497,
+      "ancient": 0.485,
+      "divine": 0.481
     },
     "pickByBracket": {
-      "herald": 4545,
-      "guardian": 17109,
-      "crusader": 39041,
-      "archon": 73468,
-      "legend": 85060,
-      "ancient": 47548,
-      "divine": 26837
+      "herald": 3967,
+      "guardian": 14898,
+      "crusader": 34103,
+      "archon": 63663,
+      "legend": 68402,
+      "ancient": 38148,
+      "divine": 21843
     },
     "counters": [
       "sniper",
+      "dragon-knight",
       "spirit-breaker",
-      "kez",
-      "morphling",
-      "weaver",
+      "necrophos",
+      "crystal-maiden",
       "mirana"
     ],
     "weakAgainst": [
@@ -5405,15 +5847,15 @@ export const HERO_DATA: readonly HeroData[] = [
       "Iron Branch",
       "Tango",
       "Magic Stick",
-      "Quelling Blade",
-      "Circlet"
+      "Circlet",
+      "Quelling Blade"
     ],
     "coreItems": [
       "Blink Dagger",
       "Staff of Wizardry",
       "Ogre Axe",
       "Point Booster",
-      "Aghanim's Shard"
+      "Blade of Alacrity"
     ]
   },
   {
@@ -5430,27 +5872,54 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.446,
     "winByBracket": {
-      "herald": 0.471,
-      "guardian": 0.458,
+      "herald": 0.453,
+      "guardian": 0.454,
       "crusader": 0.448,
-      "archon": 0.445,
+      "archon": 0.442,
       "legend": 0.446,
-      "ancient": 0.44,
-      "divine": 0.444
+      "ancient": 0.445,
+      "divine": 0.445
     },
     "pickByBracket": {
-      "herald": 2629,
-      "guardian": 9346,
-      "crusader": 19748,
-      "archon": 34785,
-      "legend": 41518,
-      "ancient": 27327,
-      "divine": 21006
+      "herald": 2253,
+      "guardian": 7534,
+      "crusader": 16875,
+      "archon": 28495,
+      "legend": 32653,
+      "ancient": 21036,
+      "divine": 16647
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "dawnbreaker",
+      "nature-s-prophet",
+      "techies",
+      "lina",
+      "drow-ranger",
+      "hoodwink"
+    ],
+    "weakAgainst": [
+      "doom",
+      "batrider",
+      "nyx-assassin",
+      "largo",
+      "ring-master",
+      "treant-protector"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Gauntlets of Strength",
+      "Tango",
+      "Circlet",
+      "Magic Stick",
+      "Quelling Blade"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Kaya",
+      "Sange",
+      "Kaya and Sange",
+      "Staff of Wizardry"
+    ]
   },
   {
     "id": "tinker",
@@ -5464,29 +5933,47 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Pusher"
     ],
-    "overallWin": 0.461,
+    "overallWin": 0.467,
     "winByBracket": {
-      "herald": 0.439,
-      "guardian": 0.448,
-      "crusader": 0.448,
-      "archon": 0.456,
-      "legend": 0.463,
-      "ancient": 0.476,
-      "divine": 0.482
+      "herald": 0.442,
+      "guardian": 0.451,
+      "crusader": 0.458,
+      "archon": 0.464,
+      "legend": 0.467,
+      "ancient": 0.478,
+      "divine": 0.487
     },
     "pickByBracket": {
-      "herald": 2705,
-      "guardian": 9427,
-      "crusader": 19431,
-      "archon": 31509,
-      "legend": 34419,
-      "ancient": 20300,
-      "divine": 14368
+      "herald": 2317,
+      "guardian": 8194,
+      "crusader": 17239,
+      "archon": 27074,
+      "legend": 27569,
+      "ancient": 16841,
+      "divine": 11558
     },
     "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "weakAgainst": [
+      "jakiro",
+      "lion",
+      "shadow-fiend",
+      "rubick"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Observer Ward",
+      "Tango",
+      "Faerie Fire",
+      "Circlet",
+      "Mantle of Intelligence"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Point Booster",
+      "Staff of Wizardry",
+      "Blink Dagger",
+      "Blade of Alacrity"
+    ]
   },
   {
     "id": "tiny",
@@ -5503,48 +5990,48 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Disabler"
     ],
-    "overallWin": 0.464,
+    "overallWin": 0.459,
     "winByBracket": {
-      "herald": 0.473,
-      "guardian": 0.449,
-      "crusader": 0.456,
-      "archon": 0.455,
-      "legend": 0.463,
-      "ancient": 0.47,
-      "divine": 0.485
+      "herald": 0.463,
+      "guardian": 0.46,
+      "crusader": 0.448,
+      "archon": 0.452,
+      "legend": 0.453,
+      "ancient": 0.467,
+      "divine": 0.48
     },
     "pickByBracket": {
-      "herald": 3301,
-      "guardian": 9700,
-      "crusader": 17849,
-      "archon": 27986,
-      "legend": 32412,
-      "ancient": 21585,
-      "divine": 19488
+      "herald": 3300,
+      "guardian": 10309,
+      "crusader": 19831,
+      "archon": 33238,
+      "legend": 36847,
+      "ancient": 24668,
+      "divine": 22755
     },
     "counters": [
       "weaver",
       "bristleback",
       "leshrac",
-      "void-spirit",
-      "mars",
-      "enchantress"
+      "abaddon",
+      "enchantress",
+      "sand-king"
     ],
     "weakAgainst": [
       "enigma",
       "bane",
       "keeper-of-the-light",
+      "chen",
       "sniper",
-      "treant-protector",
-      "kez"
+      "treant-protector"
     ],
     "startItems": [
       "Iron Branch",
       "Gauntlets of Strength",
       "Tango",
       "Magic Stick",
-      "Faerie Fire",
-      "Circlet"
+      "Circlet",
+      "Faerie Fire"
     ],
     "coreItems": [
       "Blink Dagger",
@@ -5570,27 +6057,47 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.465,
     "winByBracket": {
-      "herald": 0.495,
-      "guardian": 0.47,
+      "herald": 0.467,
+      "guardian": 0.459,
       "crusader": 0.465,
-      "archon": 0.464,
-      "legend": 0.459,
-      "ancient": 0.461,
-      "divine": 0.47
+      "archon": 0.467,
+      "legend": 0.469,
+      "ancient": 0.452,
+      "divine": 0.467
     },
     "pickByBracket": {
-      "herald": 1738,
-      "guardian": 5571,
-      "crusader": 10466,
-      "archon": 15952,
-      "legend": 15720,
-      "ancient": 8441,
-      "divine": 5392
+      "herald": 1528,
+      "guardian": 4834,
+      "crusader": 9276,
+      "archon": 14416,
+      "legend": 13195,
+      "ancient": 6807,
+      "divine": 4116
     },
-    "counters": [],
+    "counters": [
+      "gyrocopter",
+      "invoker",
+      "skywrath-mage",
+      "spirit-breaker",
+      "dawnbreaker",
+      "razor"
+    ],
     "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Boots of Speed",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Smoke of Deceit",
+      "Sentry Ward",
+      "Observer Ward"
+    ],
+    "coreItems": [
+      "Blink Dagger",
+      "Arcane Boots",
+      "Essence Distiller",
+      "Pavise",
+      "Solar Crest"
+    ]
   },
   {
     "id": "troll-warlord",
@@ -5605,29 +6112,54 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Durable"
     ],
-    "overallWin": 0.536,
+    "overallWin": 0.535,
     "winByBracket": {
-      "herald": 0.54,
-      "guardian": 0.529,
-      "crusader": 0.543,
-      "archon": 0.541,
-      "legend": 0.534,
-      "ancient": 0.535,
-      "divine": 0.53
+      "herald": 0.535,
+      "guardian": 0.537,
+      "crusader": 0.536,
+      "archon": 0.54,
+      "legend": 0.537,
+      "ancient": 0.528,
+      "divine": 0.525
     },
     "pickByBracket": {
-      "herald": 4679,
-      "guardian": 13509,
-      "crusader": 23429,
-      "archon": 35888,
-      "legend": 38334,
-      "ancient": 23125,
-      "divine": 16904
+      "herald": 4345,
+      "guardian": 11945,
+      "crusader": 21196,
+      "archon": 31579,
+      "legend": 31562,
+      "ancient": 18322,
+      "divine": 12925
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "slardar",
+      "shadow-fiend",
+      "jakiro",
+      "rubick",
+      "ogre-magi",
+      "tusk"
+    ],
+    "weakAgainst": [
+      "lion",
+      "ursa",
+      "dragon-knight",
+      "warlock"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Quelling Blade",
+      "Magic Stick",
+      "Faerie Fire",
+      "Circlet"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Broadsword",
+      "Blade of Alacrity",
+      "Battle Fury",
+      "Yasha"
+    ]
   },
   {
     "id": "tusk",
@@ -5641,29 +6173,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.489,
+    "overallWin": 0.485,
     "winByBracket": {
-      "herald": 0.442,
-      "guardian": 0.461,
-      "crusader": 0.476,
-      "archon": 0.48,
-      "legend": 0.49,
-      "ancient": 0.498,
-      "divine": 0.507
+      "herald": 0.456,
+      "guardian": 0.462,
+      "crusader": 0.469,
+      "archon": 0.473,
+      "legend": 0.489,
+      "ancient": 0.496,
+      "divine": 0.5
     },
     "pickByBracket": {
-      "herald": 1867,
-      "guardian": 6753,
-      "crusader": 15149,
-      "archon": 29792,
-      "legend": 40315,
-      "ancient": 30880,
-      "divine": 25783
+      "herald": 1712,
+      "guardian": 6144,
+      "crusader": 14023,
+      "archon": 27359,
+      "legend": 35023,
+      "ancient": 26081,
+      "divine": 22282
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "ancient-apparition",
+      "marci",
+      "void-spirit",
+      "undying",
+      "lifestealer",
+      "magnus"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "muerta",
+      "batrider",
+      "phoenix",
+      "clockwerk",
+      "venomancer"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Faerie Fire",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Blink Dagger",
+      "Phase Boots",
+      "Ogre Axe",
+      "Staff of Wizardry",
+      "Mithril Hammer"
+    ]
   },
   {
     "id": "underlord",
@@ -5679,29 +6238,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Escape"
     ],
-    "overallWin": 0.496,
+    "overallWin": 0.493,
     "winByBracket": {
-      "herald": 0.519,
-      "guardian": 0.513,
-      "crusader": 0.511,
-      "archon": 0.501,
-      "legend": 0.497,
-      "ancient": 0.474,
-      "divine": 0.481
+      "herald": 0.507,
+      "guardian": 0.509,
+      "crusader": 0.507,
+      "archon": 0.497,
+      "legend": 0.489,
+      "ancient": 0.479,
+      "divine": 0.476
     },
     "pickByBracket": {
-      "herald": 2076,
-      "guardian": 7917,
-      "crusader": 18335,
-      "archon": 34826,
-      "legend": 38735,
-      "ancient": 19896,
-      "divine": 10702
+      "herald": 1746,
+      "guardian": 6631,
+      "crusader": 15709,
+      "archon": 30177,
+      "legend": 31246,
+      "ancient": 16280,
+      "divine": 8854
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "templar-assassin",
+      "razor",
+      "gyrocopter",
+      "mars",
+      "silencer",
+      "batrider"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "lone-druid",
+      "drow-ranger",
+      "mirana",
+      "kez",
+      "necrophos"
+    ],
+    "startItems": [
+      "Gauntlets of Strength",
+      "Iron Branch",
+      "Tango",
+      "Magic Stick",
+      "Circlet",
+      "Enchanted Mango"
+    ],
+    "coreItems": [
+      "Ogre Axe",
+      "Staff of Wizardry",
+      "Blade of Alacrity",
+      "Aghanim's Shard",
+      "Point Booster"
+    ]
   },
   {
     "id": "undying",
@@ -5716,29 +6302,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.496,
+    "overallWin": 0.5,
     "winByBracket": {
-      "herald": 0.487,
-      "guardian": 0.498,
-      "crusader": 0.497,
-      "archon": 0.5,
-      "legend": 0.496,
-      "ancient": 0.491,
-      "divine": 0.495
+      "herald": 0.494,
+      "guardian": 0.497,
+      "crusader": 0.503,
+      "archon": 0.502,
+      "legend": 0.502,
+      "ancient": 0.496,
+      "divine": 0.498
     },
     "pickByBracket": {
-      "herald": 6612,
-      "guardian": 25301,
-      "crusader": 54599,
-      "archon": 97767,
-      "legend": 106070,
-      "ancient": 57290,
-      "divine": 36672
+      "herald": 5398,
+      "guardian": 20429,
+      "crusader": 45522,
+      "archon": 79776,
+      "legend": 79918,
+      "ancient": 42801,
+      "divine": 27760
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "lion",
+      "invoker",
+      "dragon-knight",
+      "underlord",
+      "lich",
+      "void-spirit"
+    ],
+    "weakAgainst": [
+      "treant-protector",
+      "jakiro",
+      "winter-wyvern",
+      "beastmaster",
+      "pangolier",
+      "techies"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Enchanted Mango",
+      "Tango",
+      "Gauntlets of Strength",
+      "Observer and Sentry Wards",
+      "Blood Grenade"
+    ],
+    "coreItems": [
+      "Aghanim's Shard",
+      "Blink Dagger",
+      "Vitality Booster",
+      "Point Booster",
+      "Soul Booster"
+    ]
   },
   {
     "id": "ursa",
@@ -5752,56 +6365,29 @@ export const HERO_DATA: readonly HeroData[] = [
       "Durable",
       "Disabler"
     ],
-    "overallWin": 0.486,
+    "overallWin": 0.487,
     "winByBracket": {
-      "herald": 0.458,
-      "guardian": 0.452,
-      "crusader": 0.464,
-      "archon": 0.485,
+      "herald": 0.442,
+      "guardian": 0.457,
+      "crusader": 0.472,
+      "archon": 0.487,
       "legend": 0.496,
-      "ancient": 0.502,
-      "divine": 0.502
+      "ancient": 0.498,
+      "divine": 0.498
     },
     "pickByBracket": {
-      "herald": 4900,
-      "guardian": 15111,
-      "crusader": 28967,
-      "archon": 48048,
-      "legend": 54174,
-      "ancient": 32599,
-      "divine": 21497
+      "herald": 4718,
+      "guardian": 14296,
+      "crusader": 28220,
+      "archon": 47178,
+      "legend": 51540,
+      "ancient": 30644,
+      "divine": 19888
     },
-    "counters": [
-      "underlord",
-      "timbersaw",
-      "morphling",
-      "dark-willow",
-      "muerta",
-      "gyrocopter"
-    ],
-    "weakAgainst": [
-      "treant-protector",
-      "silencer",
-      "faceless-void",
-      "sniper",
-      "lich",
-      "doom"
-    ],
-    "startItems": [
-      "Iron Branch",
-      "Tango",
-      "Quelling Blade",
-      "Faerie Fire",
-      "Magic Stick",
-      "Circlet"
-    ],
-    "coreItems": [
-      "Broadsword",
-      "Mithril Hammer",
-      "Blink Dagger",
-      "Battle Fury",
-      "Ogre Axe"
-    ]
+    "counters": [],
+    "weakAgainst": [],
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "vengeful-spirit",
@@ -5817,40 +6403,40 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Escape"
     ],
-    "overallWin": 0.531,
+    "overallWin": 0.532,
     "winByBracket": {
-      "herald": 0.526,
-      "guardian": 0.53,
-      "crusader": 0.536,
-      "archon": 0.533,
-      "legend": 0.534,
-      "ancient": 0.527,
-      "divine": 0.519
+      "herald": 0.528,
+      "guardian": 0.536,
+      "crusader": 0.541,
+      "archon": 0.534,
+      "legend": 0.531,
+      "ancient": 0.529,
+      "divine": 0.522
     },
     "pickByBracket": {
-      "herald": 5685,
-      "guardian": 20153,
-      "crusader": 41991,
-      "archon": 74500,
-      "legend": 81243,
-      "ancient": 44256,
-      "divine": 22927
+      "herald": 4860,
+      "guardian": 17421,
+      "crusader": 37900,
+      "archon": 66272,
+      "legend": 70660,
+      "ancient": 39050,
+      "divine": 21167
     },
     "counters": [
       "lich",
-      "ursa",
       "shadow-shaman",
+      "ursa",
       "disruptor",
       "lina",
       "queen-of-pain"
     ],
     "weakAgainst": [
       "rubick",
-      "crystal-maiden",
       "doom",
       "ogre-magi",
-      "luna",
-      "windranger"
+      "windranger",
+      "crystal-maiden",
+      "luna"
     ],
     "startItems": [
       "Iron Branch",
@@ -5882,29 +6468,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Pusher",
       "Disabler"
     ],
-    "overallWin": 0.491,
+    "overallWin": 0.489,
     "winByBracket": {
-      "herald": 0.492,
-      "guardian": 0.489,
-      "crusader": 0.494,
+      "herald": 0.486,
+      "guardian": 0.488,
+      "crusader": 0.495,
       "archon": 0.493,
-      "legend": 0.492,
-      "ancient": 0.49,
-      "divine": 0.483
+      "legend": 0.489,
+      "ancient": 0.484,
+      "divine": 0.48
     },
     "pickByBracket": {
-      "herald": 6160,
-      "guardian": 21217,
-      "crusader": 44803,
-      "archon": 79461,
-      "legend": 86830,
-      "ancient": 48435,
-      "divine": 29545
+      "herald": 5238,
+      "guardian": 18607,
+      "crusader": 40560,
+      "archon": 69900,
+      "legend": 71222,
+      "ancient": 37850,
+      "divine": 22608
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "shadow-fiend",
+      "snapfire",
+      "tidehunter",
+      "tusk",
+      "void-spirit",
+      "storm-spirit"
+    ],
+    "weakAgainst": [
+      "ember-spirit",
+      "doom",
+      "axe",
+      "slardar",
+      "invoker",
+      "pudge"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Faerie Fire",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Arcane Boots",
+      "Staff of Wizardry",
+      "Diadem",
+      "Spirit Vessel",
+      "Pavise"
+    ]
   },
   {
     "id": "viper",
@@ -5919,29 +6532,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Disabler"
     ],
-    "overallWin": 0.483,
+    "overallWin": 0.485,
     "winByBracket": {
-      "herald": 0.484,
-      "guardian": 0.482,
-      "crusader": 0.479,
+      "herald": 0.479,
+      "guardian": 0.484,
+      "crusader": 0.48,
       "archon": 0.482,
-      "legend": 0.485,
-      "ancient": 0.487,
-      "divine": 0.486
+      "legend": 0.489,
+      "ancient": 0.493,
+      "divine": 0.493
     },
     "pickByBracket": {
-      "herald": 10116,
-      "guardian": 28251,
-      "crusader": 46275,
-      "archon": 66261,
-      "legend": 61801,
-      "ancient": 30579,
-      "divine": 18247
+      "herald": 9095,
+      "guardian": 25776,
+      "crusader": 43237,
+      "archon": 61613,
+      "legend": 55399,
+      "ancient": 26754,
+      "divine": 16206
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "dragon-knight",
+      "skywrath-mage",
+      "silencer",
+      "pangolier",
+      "bristleback",
+      "ogre-magi"
+    ],
+    "weakAgainst": [
+      "techies",
+      "void-spirit",
+      "shadow-demon",
+      "beastmaster",
+      "axe",
+      "treant-protector"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Tango",
+      "Faerie Fire",
+      "Observer Ward",
+      "Enchanted Mango"
+    ],
+    "coreItems": [
+      "Blade of Alacrity",
+      "Dragon Lance",
+      "Staff of Wizardry",
+      "Force Staff",
+      "Hurricane Pike"
+    ]
   },
   {
     "id": "visage",
@@ -5957,29 +6597,42 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Pusher"
     ],
-    "overallWin": 0.529,
+    "overallWin": 0.535,
     "winByBracket": {
-      "herald": 0.536,
-      "guardian": 0.516,
-      "crusader": 0.518,
-      "archon": 0.518,
-      "legend": 0.529,
-      "ancient": 0.537,
-      "divine": 0.553
+      "herald": 0.524,
+      "guardian": 0.509,
+      "crusader": 0.529,
+      "archon": 0.525,
+      "legend": 0.535,
+      "ancient": 0.555,
+      "divine": 0.549
     },
     "pickByBracket": {
-      "herald": 1353,
-      "guardian": 4517,
-      "crusader": 9111,
-      "archon": 14751,
-      "legend": 16292,
-      "ancient": 10575,
-      "divine": 10111
+      "herald": 1074,
+      "guardian": 3663,
+      "crusader": 7251,
+      "archon": 11221,
+      "legend": 12232,
+      "ancient": 8034,
+      "divine": 8210
     },
     "counters": [],
     "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "startItems": [
+      "Iron Branch",
+      "Circlet",
+      "Enchanted Mango",
+      "Tango",
+      "Faerie Fire",
+      "Magic Stick"
+    ],
+    "coreItems": [
+      "Drum of Endurance",
+      "Vladmir's Offering",
+      "Ring of Tarrasque",
+      "Aghanim's Shard",
+      "Boots of Bearing"
+    ]
   },
   {
     "id": "void-spirit",
@@ -5994,24 +6647,24 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.501,
+    "overallWin": 0.502,
     "winByBracket": {
-      "herald": 0.479,
-      "guardian": 0.486,
-      "crusader": 0.488,
-      "archon": 0.502,
-      "legend": 0.504,
-      "ancient": 0.507,
-      "divine": 0.502
+      "herald": 0.482,
+      "guardian": 0.488,
+      "crusader": 0.494,
+      "archon": 0.501,
+      "legend": 0.505,
+      "ancient": 0.509,
+      "divine": 0.501
     },
     "pickByBracket": {
-      "herald": 2549,
-      "guardian": 8510,
-      "crusader": 17929,
-      "archon": 34873,
-      "legend": 48505,
-      "ancient": 35875,
-      "divine": 33835
+      "herald": 2503,
+      "guardian": 8188,
+      "crusader": 17644,
+      "archon": 35394,
+      "legend": 46019,
+      "ancient": 34427,
+      "divine": 32486
     },
     "counters": [],
     "weakAgainst": [],
@@ -6030,29 +6683,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Initiator",
       "Disabler"
     ],
-    "overallWin": 0.498,
+    "overallWin": 0.502,
     "winByBracket": {
-      "herald": 0.497,
+      "herald": 0.515,
       "guardian": 0.513,
-      "crusader": 0.512,
-      "archon": 0.503,
-      "legend": 0.492,
-      "ancient": 0.491,
-      "divine": 0.482
+      "crusader": 0.509,
+      "archon": 0.505,
+      "legend": 0.499,
+      "ancient": 0.495,
+      "divine": 0.49
     },
     "pickByBracket": {
-      "herald": 3845,
-      "guardian": 14314,
-      "crusader": 30278,
-      "archon": 54745,
-      "legend": 58319,
-      "ancient": 30304,
-      "divine": 21933
+      "herald": 3450,
+      "guardian": 12927,
+      "crusader": 28655,
+      "archon": 50879,
+      "legend": 53580,
+      "ancient": 28511,
+      "divine": 20656
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "sniper",
+      "techies",
+      "sand-king",
+      "ancient-apparition",
+      "doom",
+      "crystal-maiden"
+    ],
+    "weakAgainst": [
+      "keeper-of-the-light",
+      "treant-protector",
+      "slark",
+      "shadow-demon",
+      "witch-doctor",
+      "kunkka"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Blood Grenade",
+      "Observer and Sentry Wards",
+      "Smoke of Deceit",
+      "Tango",
+      "Sentry Ward"
+    ],
+    "coreItems": [
+      "Arcane Boots",
+      "Pavise",
+      "Solar Crest",
+      "Staff of Wizardry",
+      "Glimmer Cape"
+    ]
   },
   {
     "id": "weaver",
@@ -6065,31 +6745,32 @@ export const HERO_DATA: readonly HeroData[] = [
       "Carry",
       "Escape"
     ],
-    "overallWin": 0.501,
+    "overallWin": 0.502,
     "winByBracket": {
-      "herald": 0.505,
+      "herald": 0.509,
       "guardian": 0.505,
-      "crusader": 0.496,
-      "archon": 0.499,
+      "crusader": 0.5,
+      "archon": 0.5,
       "legend": 0.501,
       "ancient": 0.504,
-      "divine": 0.502
+      "divine": 0.505
     },
     "pickByBracket": {
-      "herald": 6465,
-      "guardian": 19330,
-      "crusader": 33762,
-      "archon": 54195,
-      "legend": 57546,
-      "ancient": 32601,
-      "divine": 24587
+      "herald": 6032,
+      "guardian": 18698,
+      "crusader": 35392,
+      "archon": 57107,
+      "legend": 58803,
+      "ancient": 34273,
+      "divine": 25433
     },
     "counters": [
-      "ancient-apparition",
-      "brewmaster",
       "lion",
       "queen-of-pain",
-      "snapfire"
+      "ancient-apparition",
+      "luna",
+      "snapfire",
+      "brewmaster"
     ],
     "weakAgainst": [
       "morphling",
@@ -6097,20 +6778,20 @@ export const HERO_DATA: readonly HeroData[] = [
       "centaur-warrunner",
       "batrider",
       "shadow-demon",
-      "rubick"
+      "void-spirit"
     ],
     "startItems": [
       "Iron Branch",
+      "Circlet",
       "Tango",
       "Faerie Fire",
-      "Circlet",
       "Magic Stick",
-      "Magic Wand"
+      "Blood Grenade"
     ],
     "coreItems": [
       "Mithril Hammer",
-      "Aghanim's Shard",
       "Blade of Alacrity",
+      "Aghanim's Shard",
       "Desolator",
       "Dragon Lance"
     ]
@@ -6129,55 +6810,55 @@ export const HERO_DATA: readonly HeroData[] = [
       "Escape",
       "Nuker"
     ],
-    "overallWin": 0.498,
+    "overallWin": 0.5,
     "winByBracket": {
-      "herald": 0.497,
-      "guardian": 0.497,
-      "crusader": 0.494,
-      "archon": 0.494,
-      "legend": 0.496,
-      "ancient": 0.502,
-      "divine": 0.508
+      "herald": 0.508,
+      "guardian": 0.496,
+      "crusader": 0.496,
+      "archon": 0.492,
+      "legend": 0.5,
+      "ancient": 0.505,
+      "divine": 0.511
     },
     "pickByBracket": {
-      "herald": 10824,
-      "guardian": 36516,
-      "crusader": 73320,
-      "archon": 130191,
-      "legend": 153999,
-      "ancient": 96514,
-      "divine": 73381
+      "herald": 9668,
+      "guardian": 33041,
+      "crusader": 67938,
+      "archon": 121231,
+      "legend": 137522,
+      "ancient": 86345,
+      "divine": 66721
     },
     "counters": [
-      "zeus",
       "grimstroke",
+      "zeus",
       "weaver",
       "lifestealer",
-      "underlord",
-      "crystal-maiden"
+      "crystal-maiden",
+      "outworld-devourer"
     ],
     "weakAgainst": [
       "treant-protector",
       "enigma",
       "lone-druid",
       "ember-spirit",
-      "bane",
-      "io"
+      "io",
+      "bane"
     ],
     "startItems": [
       "Iron Branch",
       "Tango",
       "Circlet",
       "Observer and Sentry Wards",
-      "Faerie Fire",
-      "Blood Grenade"
+      "Blood Grenade",
+      "Faerie Fire"
     ],
     "coreItems": [
       "Essence Distiller",
-      "Mithril Hammer",
       "Vitality Booster",
-      "Maelstrom",
-      "Blade of Alacrity"
+      "Consecrated Wraps",
+      "Blade of Alacrity",
+      "Mithril Hammer"
     ]
   },
   {
@@ -6192,29 +6873,56 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Nuker"
     ],
-    "overallWin": 0.503,
+    "overallWin": 0.497,
     "winByBracket": {
-      "herald": 0.479,
-      "guardian": 0.487,
-      "crusader": 0.49,
-      "archon": 0.495,
-      "legend": 0.508,
-      "ancient": 0.508,
-      "divine": 0.522
+      "herald": 0.47,
+      "guardian": 0.494,
+      "crusader": 0.483,
+      "archon": 0.491,
+      "legend": 0.498,
+      "ancient": 0.506,
+      "divine": 0.512
     },
     "pickByBracket": {
-      "herald": 2703,
-      "guardian": 10005,
-      "crusader": 21147,
-      "archon": 36017,
-      "legend": 41148,
-      "ancient": 26870,
-      "divine": 25987
+      "herald": 2302,
+      "guardian": 8823,
+      "crusader": 19258,
+      "archon": 33494,
+      "legend": 36391,
+      "ancient": 22953,
+      "divine": 22537
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "underlord",
+      "dawnbreaker",
+      "dark-seer",
+      "undying",
+      "void-spirit",
+      "slardar"
+    ],
+    "weakAgainst": [
+      "keeper-of-the-light",
+      "beastmaster",
+      "lone-druid",
+      "doom",
+      "snapfire",
+      "largo"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Tango",
+      "Observer and Sentry Wards",
+      "Faerie Fire",
+      "Blood Grenade",
+      "Smoke of Deceit"
+    ],
+    "coreItems": [
+      "Blink Dagger",
+      "Power Treads",
+      "Arcane Boots",
+      "Staff of Wizardry",
+      "Force Staff"
+    ]
   },
   {
     "id": "witch-doctor",
@@ -6228,56 +6936,43 @@ export const HERO_DATA: readonly HeroData[] = [
       "Nuker",
       "Disabler"
     ],
-    "overallWin": 0.515,
+    "overallWin": 0.517,
     "winByBracket": {
-      "herald": 0.514,
-      "guardian": 0.521,
+      "herald": 0.527,
+      "guardian": 0.529,
       "crusader": 0.522,
-      "archon": 0.521,
-      "legend": 0.515,
-      "ancient": 0.506,
-      "divine": 0.498
+      "archon": 0.523,
+      "legend": 0.517,
+      "ancient": 0.51,
+      "divine": 0.497
     },
     "pickByBracket": {
-      "herald": 10556,
-      "guardian": 40293,
-      "crusader": 86863,
-      "archon": 154648,
-      "legend": 165826,
-      "ancient": 86918,
-      "divine": 51784
+      "herald": 8878,
+      "guardian": 33698,
+      "crusader": 73784,
+      "archon": 132082,
+      "legend": 136639,
+      "ancient": 73000,
+      "divine": 46608
     },
     "counters": [
       "dazzle",
-      "outworld-devourer",
       "kez",
-      "slark",
-      "centaur-warrunner",
-      "pudge"
+      "warlock",
+      "pudge",
+      "outworld-devourer",
+      "centaur-warrunner"
     ],
     "weakAgainst": [
       "ember-spirit",
       "snapfire",
       "largo",
-      "earthshaker",
+      "mirana",
       "clockwerk",
-      "mirana"
+      "earthshaker"
     ],
-    "startItems": [
-      "Iron Branch",
-      "Tango",
-      "Blood Grenade",
-      "Observer and Sentry Wards",
-      "Smoke of Deceit",
-      "Enchanted Mango"
-    ],
-    "coreItems": [
-      "Arcane Boots",
-      "Pavise",
-      "Blink Dagger",
-      "Aghanim's Shard",
-      "Staff of Wizardry"
-    ]
+    "startItems": [],
+    "coreItems": []
   },
   {
     "id": "wraith-king",
@@ -6293,29 +6988,51 @@ export const HERO_DATA: readonly HeroData[] = [
       "Disabler",
       "Initiator"
     ],
-    "overallWin": 0.547,
+    "overallWin": 0.55,
     "winByBracket": {
-      "herald": 0.557,
-      "guardian": 0.56,
-      "crusader": 0.56,
-      "archon": 0.552,
-      "legend": 0.544,
-      "ancient": 0.538,
-      "divine": 0.526
+      "herald": 0.558,
+      "guardian": 0.557,
+      "crusader": 0.564,
+      "archon": 0.554,
+      "legend": 0.551,
+      "ancient": 0.537,
+      "divine": 0.522
     },
     "pickByBracket": {
-      "herald": 7901,
-      "guardian": 29567,
-      "crusader": 64615,
-      "archon": 118130,
-      "legend": 132542,
-      "ancient": 70147,
-      "divine": 37169
+      "herald": 6747,
+      "guardian": 24459,
+      "crusader": 54964,
+      "archon": 100021,
+      "legend": 106702,
+      "ancient": 56267,
+      "divine": 29560
     },
-    "counters": [],
-    "weakAgainst": [],
-    "startItems": [],
-    "coreItems": []
+    "counters": [
+      "lion",
+      "chaos-knight"
+    ],
+    "weakAgainst": [
+      "pudge",
+      "invoker",
+      "ogre-magi",
+      "skywrath-mage",
+      "disruptor"
+    ],
+    "startItems": [
+      "Iron Branch",
+      "Quelling Blade",
+      "Tango",
+      "Gauntlets of Strength",
+      "Magic Stick",
+      "Circlet"
+    ],
+    "coreItems": [
+      "Sacred Relic",
+      "Radiance",
+      "Talisman of Evasion",
+      "Blink Dagger",
+      "Mithril Hammer"
+    ]
   },
   {
     "id": "zeus",
@@ -6330,38 +7047,38 @@ export const HERO_DATA: readonly HeroData[] = [
     ],
     "overallWin": 0.493,
     "winByBracket": {
-      "herald": 0.481,
-      "guardian": 0.488,
-      "crusader": 0.497,
+      "herald": 0.489,
+      "guardian": 0.487,
+      "crusader": 0.494,
       "archon": 0.495,
       "legend": 0.496,
-      "ancient": 0.492,
-      "divine": 0.485
+      "ancient": 0.489,
+      "divine": 0.49
     },
     "pickByBracket": {
-      "herald": 8672,
-      "guardian": 28537,
-      "crusader": 57696,
-      "archon": 101126,
-      "legend": 109943,
-      "ancient": 59264,
-      "divine": 35221
+      "herald": 7750,
+      "guardian": 25723,
+      "crusader": 52558,
+      "archon": 91306,
+      "legend": 94178,
+      "ancient": 50617,
+      "divine": 30427
     },
     "counters": [
-      "dawnbreaker",
       "invoker",
+      "dawnbreaker",
+      "timbersaw",
+      "lion",
       "necrophos",
-      "ursa",
-      "axe",
-      "lion"
+      "dragon-knight"
     ],
     "weakAgainst": [
       "juggernaut",
       "windranger",
-      "grimstroke",
       "sniper",
-      "centaur-warrunner",
-      "ember-spirit"
+      "grimstroke",
+      "ember-spirit",
+      "centaur-warrunner"
     ],
     "startItems": [
       "Iron Branch",
